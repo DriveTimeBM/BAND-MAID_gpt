@@ -1,32 +1,20 @@
 ﻿[
     {
         "Category":  "YouTube",
-        "Item":  "① BAND-MAID / FREEDOM (Official Live Video) https://youtu.be/FHpuEqMAcDg",
-        "Milestone":  "  👀 Surpassed **4,200,000** views!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
-    },
-    {
-        "Category":  "YouTube",
-        "Item":  "② BAND-MAID / Choose me  (Official Music Video) https://youtu.be/MZIJ2vFxu9Y",
-        "Milestone":  "  👀 Surpassed **16,500,000** views!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
-    },
-    {
-        "Category":  "YouTube",
-        "Item":  "③ Unleash!!!!! https://youtu.be/g8aEQ2XR2UI",
-        "Milestone":  "  👀 Surpassed **1,000,000** views!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
-    },
-    {
-        "Category":  "YouTube",
-        "Item":  "④ Choose me https://youtu.be/Imq5n_Cmd4o",
+        "Item":  "① BAND-MAID / SPIN (Official Music Video)  Anime \"BEYBLADE X\" Ending Theme Song https://youtu.be/Z7I13kDOoQk",
         "Milestone":  "  👀 Surpassed **2,300,000** views!",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
     },
     {
-        "Category":  "YouTube",
-        "Item":  "⑤ BAND-MAID / SPIN (Official Music Video)  Anime \"BEYBLADE X\" Ending Theme Song https://youtu.be/Z7I13kDOoQk",
-        "Milestone":  "  👀 Surpassed **2,200,000** views!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+        "Category":  "Spotify",
+        "Item":  "① Brightest Star ",
+        "Milestone":  "🌟 Surpassed **700,000** streams!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
+    },
+    {
+        "Category":  "Spotify",
+        "Item":  "② SUPER SUNSHINE ",
+        "Milestone":  "🌞 Surpassed **400,000** streams!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
     }
 ]
