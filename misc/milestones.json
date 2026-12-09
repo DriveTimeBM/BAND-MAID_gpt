@@ -1,20 +1,26 @@
 ﻿[
     {
-        "Category":  "YouTube AGGREGATE Views",
-        "Item":  "① from now on ",
-        "Milestone":  "🔛 aggregate views surpassed **3** million!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
-    },
-    {
-        "Category":  "YouTube",
-        "Item":  "① BAND-MAID / ENERGETIC (Official Music Video) https://youtu.be/NpZjslVGhbE",
-        "Milestone":  "  👀 Surpassed **2,200,000** views!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+        "Category":  "Spotify",
+        "Item":  "① Choose me ",
+        "Milestone":  "🗳️ Surpassed **16,400,000** streams!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
     },
     {
         "Category":  "Spotify",
-        "Item":  "① DICE ",
-        "Milestone":  "🎲 Surpassed **6,500,000** streams!",
+        "Item":  "② I can\u0027t live without you. ",
+        "Milestone":  "❤️🔗 Surpassed **3,500,000** streams!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
+    },
+    {
+        "Category":  "Spotify",
+        "Item":  "③ Show Them ",
+        "Milestone":  "⚠️ Surpassed **3,100,000** streams!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
+    },
+    {
+        "Category":  "Spotify",
+        "Item":  "④ Corallium ",
+        "Milestone":  "🪸 Surpassed **1,700,000** streams!",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
     }
 ]
