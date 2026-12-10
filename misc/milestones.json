@@ -1,26 +1,6 @@
-﻿[
-    {
-        "Category":  "Spotify",
-        "Item":  "① Choose me ",
-        "Milestone":  "🗳️ Surpassed **16,400,000** streams!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
-    },
-    {
-        "Category":  "Spotify",
-        "Item":  "② I can\u0027t live without you. ",
-        "Milestone":  "❤️🔗 Surpassed **3,500,000** streams!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
-    },
-    {
-        "Category":  "Spotify",
-        "Item":  "③ Show Them ",
-        "Milestone":  "⚠️ Surpassed **3,100,000** streams!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
-    },
-    {
-        "Category":  "Spotify",
-        "Item":  "④ Corallium ",
-        "Milestone":  "🪸 Surpassed **1,700,000** streams!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
-    }
-]
+﻿{
+    "Category":  "Total Streams",
+    "Item":  "Combined Total Streams [YT+Spotify+Billi]",
+    "Milestone":  "  📺 Surpassed **550** MILLION streams!",
+    "Image":  ""
+}
