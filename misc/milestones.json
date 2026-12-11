@@ -1,6 +1,14 @@
-﻿{
-    "Category":  "Total Streams",
-    "Item":  "Combined Total Streams [YT+Spotify+Billi]",
-    "Milestone":  "  📺 Surpassed **550** MILLION streams!",
-    "Image":  ""
-}
+﻿[
+    {
+        "Category":  "YouTube",
+        "Item":  "① BAND-MAID / Thrill (スリル)  (Official Music Video) https://youtu.be/Uds7g3M-4lQ",
+        "Milestone":  "  👀 Surpassed **24,100,000** views!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+    },
+    {
+        "Category":  "Spotify",
+        "Item":  "① Sense ",
+        "Milestone":  "👁️ Surpassed **11,200,000** streams!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
+    }
+]
