@@ -1,6 +1,32 @@
-﻿{
-    "Category":  "Okyuji",
-    "Item":  "① 11 years ago 🗾",
-    "Detail":  "  🇯🇵 club vijon - Osaka,JP [6 songs]",
-    "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
-}
+﻿[
+    {
+        "Category":  "Live Debut",
+        "Item":  "① After Life ",
+        "Detail":  " 💀 was first played live 6 years ago at Harevutai, Tokyo, Japan",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Toyosu%20Pit%20colorpop.png"
+    },
+    {
+        "Category":  "Live Debut",
+        "Item":  "② Different ",
+        "Detail":  " ≠ was first played live 6 years ago at Harevutai, Tokyo, Japan",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Toyosu%20Pit%20colorpop.png"
+    },
+    {
+        "Category":  "YouTube Release",
+        "Item":  "① After Life",
+        "Detail":  "  ▶️ was released 6 years ago. https://youtu.be/kkFIoq1TeA0",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+    },
+    {
+        "Category":  "Okyuji",
+        "Item":  "① 6 years ago 🗾",
+        "Detail":  "  🇯🇵 harevutai - Tokyo,JP [23 songs]",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
+    },
+    {
+        "Category":  "Birthday",
+        "Item":  "Akane\u0027s birthday is December 14",
+        "Detail":  "🎂🎉🎈🦍🍌🥁",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Akane/A-chan%20banana%20rounded.png"
+    }
+]
