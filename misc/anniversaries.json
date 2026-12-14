@@ -1,26 +1,20 @@
 ﻿[
     {
-        "Category":  "Live Debut",
+        "Category":  "Song Release",
         "Item":  "① After Life ",
-        "Detail":  " 💀 was first played live 6 years ago at Harevutai, Tokyo, Japan",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Toyosu%20Pit%20colorpop.png"
-    },
-    {
-        "Category":  "Live Debut",
-        "Item":  "② Different ",
-        "Detail":  " ≠ was first played live 6 years ago at Harevutai, Tokyo, Japan",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Toyosu%20Pit%20colorpop.png"
-    },
-    {
-        "Category":  "YouTube Release",
-        "Item":  "① After Life",
-        "Detail":  "  ▶️ was released 6 years ago. https://youtu.be/kkFIoq1TeA0",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+        "Detail":  "💀 was released 6 years ago.",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/UW_quilt.png"
     },
     {
         "Category":  "Okyuji",
-        "Item":  "① 6 years ago 🗾",
-        "Detail":  "  🇯🇵 harevutai - Tokyo,JP [23 songs]",
+        "Item":  "① 13 years ago 🗾",
+        "Detail":  "  🇯🇵 Shibuya Milkyway - Tokyo,JP [0 songs]",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
+    },
+    {
+        "Category":  "Okyuji",
+        "Item":  "② 8 years ago 🗾",
+        "Detail":  "  🇯🇵 Nagano CLUB JUNK BOX - Nagano,JP [24 songs]",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
     },
     {
