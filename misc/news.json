@@ -24,6 +24,14 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
+        "ContentId":  "181827",
+        "Date":  "2018-07-03",
+        "Category":  "NEWS",
+        "Title":  "[NEWS] The BAND-MAID official site has been renewed!",
+        "Url":  "https://bandmaid.tokyo/contents/181827",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
         "ContentId":  "181183",
         "Date":  "2018-07-03",
         "Category":  "INFO",
@@ -37,14 +45,6 @@
         "Category":  "NEWS",
         "Title":  "【MV Release】3rd Single \"start over\" Music Video Public Release! \"REAL EXISTENCE\" Okyuuji Video ver. out as well!",
         "Url":  "https://bandmaid.tokyo/contents/181853",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
-        "ContentId":  "181827",
-        "Date":  "2018-07-03",
-        "Category":  "NEWS",
-        "Title":  "[NEWS] The BAND-MAID official site has been renewed!",
-        "Url":  "https://bandmaid.tokyo/contents/181827",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
@@ -144,19 +144,19 @@
         "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/200659/content_gekidou.jpg"
     },
     {
-        "ContentId":  "219235",
-        "Date":  "2019-01-16",
-        "Category":  "お給仕",
-        "Title":  "【NEWS】BAND-MAID お盟主様の会 【Acoustic \u0026 Talk】　開催決定！",
-        "Url":  "https://bandmaid.tokyo/contents/219235",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
         "ContentId":  "219240",
         "Date":  "2019-01-16",
         "Category":  "NEWS",
         "Title":  "【NEWS】Digital sales of our brand new singles “Bubble” and “glory” 　※サブスクリプション配信情報",
         "Url":  "https://bandmaid.tokyo/contents/219240",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
+        "ContentId":  "219235",
+        "Date":  "2019-01-16",
+        "Category":  "お給仕",
+        "Title":  "【NEWS】BAND-MAID お盟主様の会 【Acoustic \u0026 Talk】　開催決定！",
+        "Url":  "https://bandmaid.tokyo/contents/219235",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
@@ -392,6 +392,14 @@
         "Thumbnail":  "https://img.barks.jp/image/review/1000172299/0.jpg"
     },
     {
+        "ContentId":  "276481",
+        "Date":  "2019-10-29",
+        "Category":  "NEWS",
+        "Title":  "[English Version Series⑦] BAND-MAID Road to “WORLD DOMINATION” New York②",
+        "Url":  "https://bandmaid.tokyo/contents/276481",
+        "Thumbnail":  "https://img.barks.jp/image/review/1000172299/0.jpg"
+    },
+    {
         "ContentId":  "276482",
         "Date":  "2019-10-29",
         "Category":  "NEWS",
@@ -414,14 +422,6 @@
         "Title":  "[English Version Series FINAL] BAND-MAID Road to “WORLD DOMINATION” Los Angeles②",
         "Url":  "https://bandmaid.tokyo/contents/252229",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
-        "ContentId":  "276481",
-        "Date":  "2019-10-29",
-        "Category":  "NEWS",
-        "Title":  "[English Version Series⑦] BAND-MAID Road to “WORLD DOMINATION” New York②",
-        "Url":  "https://bandmaid.tokyo/contents/276481",
-        "Thumbnail":  "https://img.barks.jp/image/review/1000172299/0.jpg"
     },
     {
         "ContentId":  "277691",
@@ -632,19 +632,19 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
-        "ContentId":  "326349",
-        "Date":  "2020-06-24",
-        "Category":  "NEWS",
-        "Title":  "【NEWS】Important notification from BAND-MAID",
-        "Url":  "https://bandmaid.tokyo/contents/326349",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
         "ContentId":  "326412",
         "Date":  "2020-06-24",
         "Category":  "NEWS",
         "Title":  "Important: Information About Refunds Following Cancellation of BAND-MAID ZEPP TOUR",
         "Url":  "https://bandmaid.tokyo/contents/326412",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
+        "ContentId":  "326349",
+        "Date":  "2020-06-24",
+        "Category":  "NEWS",
+        "Title":  "【NEWS】Important notification from BAND-MAID",
+        "Url":  "https://bandmaid.tokyo/contents/326349",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
@@ -840,6 +840,14 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
+        "ContentId":  "398717",
+        "Date":  "2021-01-19",
+        "Category":  "INFO",
+        "Title":  "【INFO】BAND-MAID「Unseen World」完全生産限定盤（PCCA-04991）封入STUDIO PHOTOBOOKに関しまして",
+        "Url":  "https://bandmaid.tokyo/contents/398717",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
         "ContentId":  "398719",
         "Date":  "2021-01-19",
         "Category":  "NEWS",
@@ -848,11 +856,11 @@
         "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/319711/content_kokuchi.jpg"
     },
     {
-        "ContentId":  "398717",
-        "Date":  "2021-01-19",
-        "Category":  "INFO",
-        "Title":  "【INFO】BAND-MAID「Unseen World」完全生産限定盤（PCCA-04991）封入STUDIO PHOTOBOOKに関しまして",
-        "Url":  "https://bandmaid.tokyo/contents/398717",
+        "ContentId":  "394712",
+        "Date":  "2021-01-20",
+        "Category":  "NEWS",
+        "Title":  "[NEWS] \"Unseen World\" online listening party is set to happen! Youtube premiere is held.",
+        "Url":  "https://bandmaid.tokyo/contents/394712",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
@@ -864,19 +872,19 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
-        "ContentId":  "394712",
-        "Date":  "2021-01-20",
-        "Category":  "NEWS",
-        "Title":  "[NEWS] \"Unseen World\" online listening party is set to happen! Youtube premiere is held.",
-        "Url":  "https://bandmaid.tokyo/contents/394712",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
         "ContentId":  "402430",
         "Date":  "2021-01-27",
         "Category":  "NEWS",
         "Title":  "【NEWS】\"After Life\" Music Video released!",
         "Url":  "https://bandmaid.tokyo/contents/402430",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
+        "ContentId":  "404023",
+        "Date":  "2021-02-04",
+        "Category":  "NEWS",
+        "Title":  "[NEWS] \"Warning!\" will be the fighting song for \"World Pro Wrestling\"",
+        "Url":  "https://bandmaid.tokyo/contents/404023",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
@@ -886,14 +894,6 @@
         "Title":  "[NEWS] Release of the distribution limited song \"about Us\".",
         "Url":  "https://bandmaid.tokyo/contents/404025",
         "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/331169/content_aboutUs_M.jpg"
-    },
-    {
-        "ContentId":  "404023",
-        "Date":  "2021-02-04",
-        "Category":  "NEWS",
-        "Title":  "[NEWS] \"Warning!\" will be the fighting song for \"World Pro Wrestling\"",
-        "Url":  "https://bandmaid.tokyo/contents/404023",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
         "ContentId":  "398790",
@@ -976,20 +976,20 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
-        "ContentId":  "425109",
-        "Date":  "2021-05-01",
-        "Category":  "NEWS",
-        "Title":  "【重要】「BAND-MAID \"THE DAY OF MAID\"」来場チケット払い戻し詳細のご案内",
-        "Url":  "https://bandmaid.tokyo/contents/425109",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
         "ContentId":  "425188",
         "Date":  "2021-05-01",
         "Category":  "NEWS",
         "Title":  "【NEWS】BAND-MAID “THE DAY OF MAID” online spot sale",
         "Url":  "https://bandmaid.tokyo/contents/425188",
         "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/347677/content_BM_POP_A4_Jpn_S.jpg"
+    },
+    {
+        "ContentId":  "425109",
+        "Date":  "2021-05-01",
+        "Category":  "NEWS",
+        "Title":  "【重要】「BAND-MAID \"THE DAY OF MAID\"」来場チケット払い戻し詳細のご案内",
+        "Url":  "https://bandmaid.tokyo/contents/425109",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
         "ContentId":  "426671",
@@ -1152,19 +1152,19 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
-        "ContentId":  "478335",
-        "Date":  "2021-12-06",
-        "Category":  "TICKET",
-        "Title":  "BAND-MAID ONLINE ACOUSTIC お盟主様限定・CNプレイガイドお申込みページ",
-        "Url":  "https://bandmaid.tokyo/contents/478335",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
         "ContentId":  "478333",
         "Date":  "2021-12-06",
         "Category":  "TICKET",
         "Title":  "\"BAND-MAID ONLINE ACOUSTIC\" ZAIKO application page for OMEISYUSAMA ONLY",
         "Url":  "https://bandmaid.tokyo/contents/478333",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
+        "ContentId":  "478335",
+        "Date":  "2021-12-06",
+        "Category":  "TICKET",
+        "Title":  "BAND-MAID ONLINE ACOUSTIC お盟主様限定・CNプレイガイドお申込みページ",
+        "Url":  "https://bandmaid.tokyo/contents/478335",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
@@ -1264,19 +1264,19 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
-        "ContentId":  "541414",
-        "Date":  "2022-07-15",
-        "Category":  "NEWS",
-        "Title":  "[IMPORTANT]  \"BAND-MAID PRE US OKYUJI\" SS Ticket Buyer\u0027s Limited Color T-Shirt Size Survey Notice",
-        "Url":  "https://bandmaid.tokyo/contents/541414",
-        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
-    },
-    {
         "ContentId":  "541493",
         "Date":  "2022-07-15",
         "Category":  "NEWS",
         "Title":  "[NEWS] \"Sayonakidori\" live video from \"BAND-MAID ONLINE ACOUSTIC\" is now available for a limited time only!",
         "Url":  "https://bandmaid.tokyo/contents/541493",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
+        "ContentId":  "541414",
+        "Date":  "2022-07-15",
+        "Category":  "NEWS",
+        "Title":  "[IMPORTANT]  \"BAND-MAID PRE US OKYUJI\" SS Ticket Buyer\u0027s Limited Color T-Shirt Size Survey Notice",
+        "Url":  "https://bandmaid.tokyo/contents/541414",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
@@ -1328,20 +1328,20 @@
         "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/446886/content_SS%E7%89%B9%E5%85%B8.jpg"
     },
     {
-        "ContentId":  "538574",
-        "Date":  "2022-09-21",
-        "Category":  "NEWS",
-        "Title":  "[NEWS] BAND-MAID NEW EP 「Unleash」RELEASE INFO",
-        "Url":  "https://bandmaid.tokyo/contents/538574",
-        "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/447748/content_unleash__jkt_DVD_S.jpg"
-    },
-    {
         "ContentId":  "548169",
         "Date":  "2022-09-21",
         "Category":  "NEWS",
         "Title":  "BAND-MAID \"Unleash!!!!!\" SPECIAL CAMPAIGN",
         "Url":  "https://bandmaid.tokyo/contents/548169",
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
+    },
+    {
+        "ContentId":  "538574",
+        "Date":  "2022-09-21",
+        "Category":  "NEWS",
+        "Title":  "[NEWS] BAND-MAID NEW EP 「Unleash」RELEASE INFO",
+        "Url":  "https://bandmaid.tokyo/contents/538574",
+        "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/447748/content_unleash__jkt_DVD_S.jpg"
     },
     {
         "ContentId":  "567335",
@@ -1816,20 +1816,20 @@
         "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     },
     {
-        "ContentId":  "874311",
-        "Date":  "2024-12-09",
-        "Category":  "NEWS",
-        "Title":  "[NEWS] BAND-MAID ONLINE SHOP Update Schedule",
-        "Url":  "https://bandmaid.tokyo/contents/874311",
-        "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/678501/content_BM_AOCD_L.jpg"
-    },
-    {
         "ContentId":  "869727",
         "Date":  "2024-12-09",
         "Category":  "NEWS",
         "Title":  "[NEWS] December 25, 2024, \"BAND-MAID ACOUSTIC OKYUJI CD (March 20, 2024)\" will be released!!",
         "Url":  "https://bandmaid.tokyo/contents/869727",
         "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/678508/content_BM_AOCD_M.jpg"
+    },
+    {
+        "ContentId":  "874311",
+        "Date":  "2024-12-09",
+        "Category":  "NEWS",
+        "Title":  "[NEWS] BAND-MAID ONLINE SHOP Update Schedule",
+        "Url":  "https://bandmaid.tokyo/contents/874311",
+        "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/678501/content_BM_AOCD_L.jpg"
     },
     {
         "ContentId":  "872630",
@@ -2270,5 +2270,13 @@
         "Title":  "[NEWS] BAND-MAID ONLINE SHOP更新予定のお知らせ・ご購入ページ",
         "Url":  "https://bandmaid.tokyo/contents/1136943",
         "Thumbnail":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/898427/content_1796130923351_0.jpg"
+    },
+    {
+        "ContentId":  "1136957",
+        "Date":  "2026-12-14",
+        "Category":  "GOODS",
+        "Title":  "[NEWS] BAND-MAID ONLINE SHOP Update Schedule",
+        "Url":  "https://bandmaid.tokyo/contents/1136957",
+        "Thumbnail":  "https://bandmaid.tokyo/assets/bandmaid/ogp.png"
     }
 ]
