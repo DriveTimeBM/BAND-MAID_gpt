@@ -1,14 +1,6 @@
-﻿[
-    {
-        "Category":  "Total Streams",
-        "Item":  "YouTube Total Streams",
-        "Milestone":  "  👀 Surpassed **316** MILLION views!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
-    },
-    {
-        "Category":  "Instagram Followers",
-        "Item":  "① Instagram milestone",
-        "Milestone":  "📸Akane followers surpassed **77,000**!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/instagram.svg"
-    }
-]
+﻿{
+    "Category":  "YouTube",
+    "Item":  "① Ready to Rock https://youtu.be/5uOdE0j4h1E",
+    "Milestone":  "  👀 Surpassed **3,200,000** views!",
+    "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+}

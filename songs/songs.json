@@ -36,7 +36,7 @@
         "Album":  "New Beginning",
         "KobatoLead":  "no",
         "PlayedLiveCount":  134,
-        "SpotifyStreams":  7762740,
+        "SpotifyStreams":  7771521,
         "MediaTieIn":  null
     },
     {
@@ -46,7 +46,7 @@
         "Album":  "Different",
         "KobatoLead":  "no",
         "PlayedLiveCount":  38,
-        "SpotifyStreams":  7577720,
+        "SpotifyStreams":  7586968,
         "MediaTieIn":  "Opening theme for S3 of anime series Log Horizon"
     },
     {
@@ -56,7 +56,7 @@
         "Album":  "WORLD DOMINATION",
         "KobatoLead":  "no",
         "PlayedLiveCount":  159,
-        "SpotifyStreams":  6502732,
+        "SpotifyStreams":  6513555,
         "MediaTieIn":  null
     },
     {
@@ -186,7 +186,7 @@
         "Album":  "New Beginning",
         "KobatoLead":  "no",
         "PlayedLiveCount":  242,
-        "SpotifyStreams":  2728929,
+        "SpotifyStreams":  2731853,
         "MediaTieIn":  null
     },
     {
@@ -256,7 +256,7 @@
         "Album":  "WORLD DOMINATION",
         "KobatoLead":  "no",
         "PlayedLiveCount":  145,
-        "SpotifyStreams":  2437837,
+        "SpotifyStreams":  2440651,
         "MediaTieIn":  null
     },
     {
@@ -386,7 +386,7 @@
         "Album":  "WORLD DOMINATION",
         "KobatoLead":  "no",
         "PlayedLiveCount":  3,
-        "SpotifyStreams":  1820714,
+        "SpotifyStreams":  1822249,
         "MediaTieIn":  null
     },
     {
@@ -430,6 +430,16 @@
         "MediaTieIn":  null
     },
     {
+        "Name":  "about Us",
+        "AlternativeName":  "",
+        "ReleaseDate":  "2021-02-03T00:00:00",
+        "Album":  "about Us",
+        "KobatoLead":  "no",
+        "PlayedLiveCount":  10,
+        "SpotifyStreams":  1614009,
+        "MediaTieIn":  null
+    },
+    {
         "Name":  "anemone",
         "AlternativeName":  "",
         "ReleaseDate":  "2018-02-14T00:00:00",
@@ -440,23 +450,13 @@
         "MediaTieIn":  null
     },
     {
-        "Name":  "about Us",
-        "AlternativeName":  "",
-        "ReleaseDate":  "2021-02-03T00:00:00",
-        "Album":  "about Us",
-        "KobatoLead":  "no",
-        "PlayedLiveCount":  10,
-        "SpotifyStreams":  1612694,
-        "MediaTieIn":  null
-    },
-    {
         "Name":  "SAYONAKIDORI",
         "AlternativeName":  "サヨナキドリ",
         "ReleaseDate":  "2021-01-20T00:00:00",
         "Album":  "Unseen World",
         "KobatoLead":  "yes",
         "PlayedLiveCount":  50,
-        "SpotifyStreams":  1581852,
+        "SpotifyStreams":  1585014,
         "MediaTieIn":  null
     },
     {
@@ -586,7 +586,7 @@
         "Album":  "BAND-MAIKO",
         "KobatoLead":  "no",
         "PlayedLiveCount":  null,
-        "SpotifyStreams":  1248502,
+        "SpotifyStreams":  1250056,
         "MediaTieIn":  null
     },
     {
@@ -596,7 +596,7 @@
         "Album":  "MAID IN JAPAN",
         "KobatoLead":  "no",
         "PlayedLiveCount":  21,
-        "SpotifyStreams":  1247655,
+        "SpotifyStreams":  1248533,
         "MediaTieIn":  null
     },
     {
@@ -646,7 +646,7 @@
         "Album":  "Just Bring It",
         "KobatoLead":  "no",
         "PlayedLiveCount":  59,
-        "SpotifyStreams":  1143801,
+        "SpotifyStreams":  1144812,
         "MediaTieIn":  null
     },
     {
@@ -656,7 +656,7 @@
         "Album":  "glory",
         "KobatoLead":  "no",
         "PlayedLiveCount":  22,
-        "SpotifyStreams":  1102634,
+        "SpotifyStreams":  1103386,
         "MediaTieIn":  null
     },
     {
@@ -896,7 +896,7 @@
         "Album":  "Unleash",
         "KobatoLead":  "no",
         "PlayedLiveCount":  10,
-        "SpotifyStreams":  820599,
+        "SpotifyStreams":  821750,
         "MediaTieIn":  null
     },
     {
@@ -916,7 +916,7 @@
         "Album":  "CONQUEROR",
         "KobatoLead":  "no",
         "PlayedLiveCount":  18,
-        "SpotifyStreams":  814782,
+        "SpotifyStreams":  815766,
         "MediaTieIn":  null
     },
     {
@@ -1116,7 +1116,7 @@
         "Album":  "YOLO",
         "KobatoLead":  "no",
         "PlayedLiveCount":  50,
-        "SpotifyStreams":  604111,
+        "SpotifyStreams":  604615,
         "MediaTieIn":  null
     },
     {
@@ -1126,7 +1126,7 @@
         "Album":  "Brand New MAID",
         "KobatoLead":  "no",
         "PlayedLiveCount":  10,
-        "SpotifyStreams":  595345,
+        "SpotifyStreams":  595939,
         "MediaTieIn":  null
     },
     {
@@ -1216,7 +1216,7 @@
         "Album":  "Epic Narratives",
         "KobatoLead":  "no",
         "PlayedLiveCount":  29,
-        "SpotifyStreams":  389537,
+        "SpotifyStreams":  390754,
         "MediaTieIn":  null
     },
     {
@@ -1226,7 +1226,7 @@
         "Album":  "Epic Narratives",
         "KobatoLead":  "no",
         "PlayedLiveCount":  8,
-        "SpotifyStreams":  367757,
+        "SpotifyStreams":  368726,
         "MediaTieIn":  null
     },
     {
@@ -1286,7 +1286,7 @@
         "Album":  "SCOOOOOP",
         "KobatoLead":  "no",
         "PlayedLiveCount":  31,
-        "SpotifyStreams":  225896,
+        "SpotifyStreams":  227515,
         "MediaTieIn":  null
     },
     {
@@ -1350,6 +1350,16 @@
         "MediaTieIn":  null
     },
     {
+        "Name":  "Spring ephemeral",
+        "AlternativeName":  null,
+        "ReleaseDate":  "2026-10-28T00:00:00",
+        "Album":  "SPIN",
+        "KobatoLead":  "no",
+        "PlayedLiveCount":  4,
+        "SpotifyStreams":  63176,
+        "MediaTieIn":  null
+    },
+    {
         "Name":  "ENTROPY",
         "AlternativeName":  null,
         "ReleaseDate":  "2026-10-28T00:00:00",
@@ -1357,16 +1367,6 @@
         "KobatoLead":  "no",
         "PlayedLiveCount":  4,
         "SpotifyStreams":  58980,
-        "MediaTieIn":  null
-    },
-    {
-        "Name":  "Spring ephemeral",
-        "AlternativeName":  null,
-        "ReleaseDate":  "2026-10-28T00:00:00",
-        "Album":  "SPIN",
-        "KobatoLead":  "no",
-        "PlayedLiveCount":  4,
-        "SpotifyStreams":  57856,
         "MediaTieIn":  null
     },
     {
