@@ -168,20 +168,6 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/01%20maid_in_japan.png"
     },
     {
-        "Name":  "WORLD DOMINATION (regular edition)",
-        "Work":  "WORLD DOMINATION",
-        "Type":  "Album",
-        "TrackList":  "1. I can\u0027t live without you. 2. Play 3. One and only 4. DOMINATION 5. FATE 6. Spirit!! 7. Rock in me 8. CLANG 9. Turn me on 10. Carry on living 11. Daydreaming 12. anemone 13. Alive-or-Dead 14. DICE 15. Honey (Bonus Track)",
-        "URL":  "https://bandmaidshop.com/products/band-maid-world-domination-cd",
-        "Description":  "WORLD DOMINATION regular edition",
-        "Media":  "CD",
-        "BonusMedia":  "",
-        "BonusDesc":  "Honey (Bonus Track) MUCC cover",
-        "Publisher":  "Crown Stones",
-        "ReleaseDate":  "2018-02-14T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png"
-    },
-    {
         "Name":  "WORLD DOMINATION (type A)",
         "Work":  "WORLD DOMINATION",
         "Type":  "Album",
@@ -205,6 +191,20 @@
         "Media":  "CD+DVD",
         "BonusMedia":  "DVD",
         "BonusDesc":  "Live at Shinkiba Studio Coast on 2017.11.23 1. CHOOSE ME 2. DON’T YOU TELL ME 3. モラトリアム [Moratorium] 4. PUZZLE 5. CROSS 6. MATCHLESS GUM 7. AWKWARD 8. DAYDREAMING 9. YOLO 10. ALONE 11. REAL EXISTENCE 12. TAKE ME HIGHER!! 13. PLAY 14. SECRET MY LIPS 15. TH",
+        "Publisher":  "Crown Stones",
+        "ReleaseDate":  "2018-02-14T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png"
+    },
+    {
+        "Name":  "WORLD DOMINATION (regular edition)",
+        "Work":  "WORLD DOMINATION",
+        "Type":  "Album",
+        "TrackList":  "1. I can\u0027t live without you. 2. Play 3. One and only 4. DOMINATION 5. FATE 6. Spirit!! 7. Rock in me 8. CLANG 9. Turn me on 10. Carry on living 11. Daydreaming 12. anemone 13. Alive-or-Dead 14. DICE 15. Honey (Bonus Track)",
+        "URL":  "https://bandmaidshop.com/products/band-maid-world-domination-cd",
+        "Description":  "WORLD DOMINATION regular edition",
+        "Media":  "CD",
+        "BonusMedia":  "",
+        "BonusDesc":  "Honey (Bonus Track) MUCC cover",
         "Publisher":  "Crown Stones",
         "ReleaseDate":  "2018-02-14T00:00:00",
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png"
@@ -308,20 +308,6 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/09%20glory.png"
     },
     {
-        "Name":  "BAND-MAIKO",
-        "Work":  "BAND-MAIKO",
-        "Type":  "EP",
-        "TrackList":  "01. secret MAIKO lips 02. 虎 and 虎 (tora and tora) 03. YOLOSIOSU 04. ansan 05. Akasimahen 06. すくりーみんぐ (Screaming) 07. 祇園町 (Gion-cho)",
-        "URL":  "https://bandmaidshop.com/products/band-maiko-cd-regular-edition",
-        "Description":  "BAND-MAIKO",
-        "Media":  "CD",
-        "BonusMedia":  "",
-        "BonusDesc":  "",
-        "Publisher":  "Revolver records",
-        "ReleaseDate":  "2019-04-03T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/11%20BAND-MAIKO.png"
-    },
-    {
         "Name":  "BAND-MAIKO (1st press limited)",
         "Work":  "BAND-MAIKO",
         "Type":  "EP",
@@ -336,18 +322,32 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/11%20BAND-MAIKO.png"
     },
     {
-        "Name":  "CONQUEROR (1st press limited B)",
+        "Name":  "BAND-MAIKO",
+        "Work":  "BAND-MAIKO",
+        "Type":  "EP",
+        "TrackList":  "01. secret MAIKO lips 02. 虎 and 虎 (tora and tora) 03. YOLOSIOSU 04. ansan 05. Akasimahen 06. すくりーみんぐ (Screaming) 07. 祇園町 (Gion-cho)",
+        "URL":  "https://bandmaidshop.com/products/band-maiko-cd-regular-edition",
+        "Description":  "BAND-MAIKO",
+        "Media":  "CD",
+        "BonusMedia":  "",
+        "BonusDesc":  "",
+        "Publisher":  "Revolver records",
+        "ReleaseDate":  "2019-04-03T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/11%20BAND-MAIKO.png"
+    },
+    {
+        "Name":  "CONQUEROR",
         "Work":  "CONQUEROR",
         "Type":  "Album",
         "TrackList":  "01. PAGE 02. glory 03. Liberal 04. endless Story 05. Mirage 06. At the drop of a hat 07. Wonderland 08. Azure 09. Dilemma 10. Bubble 11. The Dragon Cries 12. Flying high 13. Catharsis 14. Blooming 15. Rinne / Reincarnation",
-        "URL":  "https://bandmaidshop.com/products/band-maid-conqueror-cd-dvd-first-limited-edition-b",
-        "Description":  "CONQUEROR CD+DVD",
-        "Media":  "CD+DVD",
-        "BonusMedia":  "DVD",
-        "BonusDesc":  "01. DOMINATION (Instrumental Video) 02. DICE (Instrumental Video) 03. onset (Instrumental Video)",
+        "URL":  "https://bandmaidshop.com/products/band-maid-conqueror-cd-dvd-normal-edition",
+        "Description":  "CONQUEROR CD",
+        "Media":  "CD",
+        "BonusMedia":  "",
+        "BonusDesc":  "",
         "Publisher":  "Revolver records",
         "ReleaseDate":  "2019-12-11T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/Conqueror_Saiki.png"
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/12%20CONQUEROR.png"
     },
     {
         "Name":  "CONQUEROR (1st press limited A)",
@@ -364,18 +364,18 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/Conqueror_Miku_Tongue.png"
     },
     {
-        "Name":  "CONQUEROR",
+        "Name":  "CONQUEROR (1st press limited B)",
         "Work":  "CONQUEROR",
         "Type":  "Album",
         "TrackList":  "01. PAGE 02. glory 03. Liberal 04. endless Story 05. Mirage 06. At the drop of a hat 07. Wonderland 08. Azure 09. Dilemma 10. Bubble 11. The Dragon Cries 12. Flying high 13. Catharsis 14. Blooming 15. Rinne / Reincarnation",
-        "URL":  "https://bandmaidshop.com/products/band-maid-conqueror-cd-dvd-normal-edition",
-        "Description":  "CONQUEROR CD",
-        "Media":  "CD",
-        "BonusMedia":  "",
-        "BonusDesc":  "",
+        "URL":  "https://bandmaidshop.com/products/band-maid-conqueror-cd-dvd-first-limited-edition-b",
+        "Description":  "CONQUEROR CD+DVD",
+        "Media":  "CD+DVD",
+        "BonusMedia":  "DVD",
+        "BonusDesc":  "01. DOMINATION (Instrumental Video) 02. DICE (Instrumental Video) 03. onset (Instrumental Video)",
         "Publisher":  "Revolver records",
         "ReleaseDate":  "2019-12-11T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/12%20CONQUEROR.png"
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/Conqueror_Saiki.png"
     },
     {
         "Name":  "WORLD DOMINATION TOUR 【進化】at LINE CUBE SHIBUYA（渋谷公会堂）DVD",
@@ -532,20 +532,6 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png"
     },
     {
-        "Name":  "Sense",
-        "Work":  "Sense",
-        "Type":  "Single",
-        "TrackList":  "01. Sense 02. 火花 (Hibana) 03. Corallium",
-        "URL":  "https://bandmaidshop.com/products/band-maid-sense-normal-edition-cd-only",
-        "Description":  "BAND-MAID - Sense - Normal Edition [CD ONLY]",
-        "Media":  "CD",
-        "BonusMedia":  "",
-        "BonusDesc":  "",
-        "Publisher":  "Pony Canyon",
-        "ReleaseDate":  "2021-10-27T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/18%20sense.png"
-    },
-    {
         "Name":  "Sense (CD+Blu-ray)",
         "Work":  "Sense",
         "Type":  "Single",
@@ -572,6 +558,48 @@
         "Publisher":  "Pony Canyon",
         "ReleaseDate":  "2021-10-27T00:00:00",
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/18%20sense.png"
+    },
+    {
+        "Name":  "Sense",
+        "Work":  "Sense",
+        "Type":  "Single",
+        "TrackList":  "01. Sense 02. 火花 (Hibana) 03. Corallium",
+        "URL":  "https://bandmaidshop.com/products/band-maid-sense-normal-edition-cd-only",
+        "Description":  "BAND-MAID - Sense - Normal Edition [CD ONLY]",
+        "Media":  "CD",
+        "BonusMedia":  "",
+        "BonusDesc":  "",
+        "Publisher":  "Pony Canyon",
+        "ReleaseDate":  "2021-10-27T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/18%20sense.png"
+    },
+    {
+        "Name":  "WORLD DOMINATION vinyl",
+        "Work":  "WORLD DOMINATION",
+        "Type":  "Album",
+        "TrackList":  "1. I can\u0027t live without you. 2. Play 3. One and only 4. DOMINATION 5. FATE 6. Spirit!! 7. Rock in me 8. CLANG 9. Turn me on 10. Carry on living 11. Daydreaming 12. anemone 13. Alive-or-Dead 14. DICE",
+        "URL":  "https://bandmaidshop.com/products/band-maid-world-domination-vinyl-2lp-limited-edition",
+        "Description":  "BAND-MAID WORLD DOMINATION (VINYL 2LP) [Limited Edition]",
+        "Media":  "Vinyl x 2",
+        "BonusMedia":  "",
+        "BonusDesc":  "",
+        "Publisher":  "Nippon Crown",
+        "ReleaseDate":  "2021-11-03T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png"
+    },
+    {
+        "Name":  "Just Bring It vinyl",
+        "Work":  "Just Bring It",
+        "Type":  "Album",
+        "TrackList":  "01. Don\u0027t you tell ME 02. Puzzle 03. モラトリアム (Moratorium) 04. YOLO 05. CROSS 06. OOPARTS 07. Take me higher ! ! 08. So,What？ 09. TIME 10. you. 11. Awkward 12. decided by myself 13. secret My lips",
+        "URL":  "https://bandmaidshop.com/products/band-maid-just-bring-it-vinyl-2lp-limited-edition",
+        "Description":  "BAND-MAID Just Bring It (VINYL 2LP) [Limited Edition]",
+        "Media":  "Vinyl x 2",
+        "BonusMedia":  "",
+        "BonusDesc":  "",
+        "Publisher":  "Nippon Crown",
+        "ReleaseDate":  "2021-11-03T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png"
     },
     {
         "Name":  "CONQUEROR vinyl",
@@ -614,34 +642,6 @@
         "Publisher":  "Nippon Crown",
         "ReleaseDate":  "2021-11-03T00:00:00",
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/02%20new_beginning.png"
-    },
-    {
-        "Name":  "Just Bring It vinyl",
-        "Work":  "Just Bring It",
-        "Type":  "Album",
-        "TrackList":  "01. Don\u0027t you tell ME 02. Puzzle 03. モラトリアム (Moratorium) 04. YOLO 05. CROSS 06. OOPARTS 07. Take me higher ! ! 08. So,What？ 09. TIME 10. you. 11. Awkward 12. decided by myself 13. secret My lips",
-        "URL":  "https://bandmaidshop.com/products/band-maid-just-bring-it-vinyl-2lp-limited-edition",
-        "Description":  "BAND-MAID Just Bring It (VINYL 2LP) [Limited Edition]",
-        "Media":  "Vinyl x 2",
-        "BonusMedia":  "",
-        "BonusDesc":  "",
-        "Publisher":  "Nippon Crown",
-        "ReleaseDate":  "2021-11-03T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png"
-    },
-    {
-        "Name":  "WORLD DOMINATION vinyl",
-        "Work":  "WORLD DOMINATION",
-        "Type":  "Album",
-        "TrackList":  "1. I can\u0027t live without you. 2. Play 3. One and only 4. DOMINATION 5. FATE 6. Spirit!! 7. Rock in me 8. CLANG 9. Turn me on 10. Carry on living 11. Daydreaming 12. anemone 13. Alive-or-Dead 14. DICE",
-        "URL":  "https://bandmaidshop.com/products/band-maid-world-domination-vinyl-2lp-limited-edition",
-        "Description":  "BAND-MAID WORLD DOMINATION (VINYL 2LP) [Limited Edition]",
-        "Media":  "Vinyl x 2",
-        "BonusMedia":  "",
-        "BonusDesc":  "",
-        "Publisher":  "Nippon Crown",
-        "ReleaseDate":  "2021-11-03T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png"
     },
     {
         "Name":  "BAND-MAID Official Score for Unseen World",
@@ -714,20 +714,6 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/20%20unleash.png"
     },
     {
-        "Name":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan.09,2023) [Regular Edition Blu-ray]",
-        "Work":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan. 9, 2023)",
-        "Type":  "Live Video",
-        "TrackList":  "1. Unleash!!!!!\n 2. Play\n 3. influencer\n 4. BLACK HOLE\n 5. DOMINATION\n 6. H-G-K\n 7. the non-fiction days\n 8. I’ll\n 9. I still seek revenge.\n10. alone\n11. onset\n12. Sayonakidori\n13. Sense\n14. Hibana\n15. Corallium\n16. about Us\n17. Memorable\n18. Manners\n19. Puzzle\n20. HATE?\n21. from now on\n22. Balance\n23. After Life\n24. endless Story\n25. NO GOD\n26. Choose me",
-        "URL":  "https://www.cdjapan.co.jp/product/PCXP-50980",
-        "Description":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan. 9, 2023) [Blu-ray] REGULAR EDITION",
-        "Media":  "Blu-ray",
-        "BonusMedia":  "",
-        "BonusDesc":  "",
-        "Publisher":  "Pony Canyon",
-        "ReleaseDate":  "2023-04-26T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/TGT%20cover.jpg"
-    },
-    {
         "Name":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan.09,2023) [Regular Edition DVD]",
         "Work":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan. 9, 2023)",
         "Type":  "Live Video",
@@ -751,6 +737,20 @@
         "Media":  "Blu-ray x 2",
         "BonusMedia":  "Blu-ray",
         "BonusDesc":  "[Blu-ray Disc-2] \"BAND-MAID U.S. Tour 2022 BEHIND-THE SCENES\" DOCUMENTARY VIDEO 90 MINUTES, PHOTOBOOK 100 Pages",
+        "Publisher":  "Pony Canyon",
+        "ReleaseDate":  "2023-04-26T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/TGT%20cover.jpg"
+    },
+    {
+        "Name":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan.09,2023) [Regular Edition Blu-ray]",
+        "Work":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan. 9, 2023)",
+        "Type":  "Live Video",
+        "TrackList":  "1. Unleash!!!!!\n 2. Play\n 3. influencer\n 4. BLACK HOLE\n 5. DOMINATION\n 6. H-G-K\n 7. the non-fiction days\n 8. I’ll\n 9. I still seek revenge.\n10. alone\n11. onset\n12. Sayonakidori\n13. Sense\n14. Hibana\n15. Corallium\n16. about Us\n17. Memorable\n18. Manners\n19. Puzzle\n20. HATE?\n21. from now on\n22. Balance\n23. After Life\n24. endless Story\n25. NO GOD\n26. Choose me",
+        "URL":  "https://www.cdjapan.co.jp/product/PCXP-50980",
+        "Description":  "BAND-MAID TOKYO GARDEN THEATER OKYUJI (Jan. 9, 2023) [Blu-ray] REGULAR EDITION",
+        "Media":  "Blu-ray",
+        "BonusMedia":  "",
+        "BonusDesc":  "",
         "Publisher":  "Pony Canyon",
         "ReleaseDate":  "2023-04-26T00:00:00",
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/TGT%20cover.jpg"
@@ -826,6 +826,20 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/Yokohama%20cover.jpg"
     },
     {
+        "Name":  "Epic Narratives (CD + Blu-ray + PHOTO BOOK)",
+        "Work":  "Epic Narratives",
+        "Type":  "Album",
+        "TrackList":  "1 Magie  2 Shambles   3 Protect You   4 SHOW THEM / BAND-MAID with The Warning  5 Forbidden tale  6 Bestie Incubus  7 Brightest Star  8 Letters to you  9 The one  10 Memorable  11 Go easy  12 Toi et moi  13 TAMAYA!  14 Get to the top",
+        "URL":  "https://bandmaidshop.com/products/band-maid-epic-narratives-limited-edition-cd-blu-ray-photo-book",
+        "Description":  "BAND-MAID \"Epic Narratives\" Limited Edition (CD + Blu-ray + PHOTO BOOK)",
+        "Media":  "CD+Blu-ray",
+        "BonusMedia":  "Blu-ray",
+        "BonusDesc":  "Day of Maid Live 2024",
+        "Publisher":  "Pony Canyon",
+        "ReleaseDate":  "2024-09-25T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/21%20Epic%20Narratives.png"
+    },
+    {
         "Name":  "Epic Narratives",
         "Work":  "Epic Narratives",
         "Type":  "Album",
@@ -854,20 +868,6 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/21%20Epic%20Narratives.png"
     },
     {
-        "Name":  "Epic Narratives (CD + Blu-ray + PHOTO BOOK)",
-        "Work":  "Epic Narratives",
-        "Type":  "Album",
-        "TrackList":  "1 Magie  2 Shambles   3 Protect You   4 SHOW THEM / BAND-MAID with The Warning  5 Forbidden tale  6 Bestie Incubus  7 Brightest Star  8 Letters to you  9 The one  10 Memorable  11 Go easy  12 Toi et moi  13 TAMAYA!  14 Get to the top",
-        "URL":  "https://bandmaidshop.com/products/band-maid-epic-narratives-limited-edition-cd-blu-ray-photo-book",
-        "Description":  "BAND-MAID \"Epic Narratives\" Limited Edition (CD + Blu-ray + PHOTO BOOK)",
-        "Media":  "CD+Blu-ray",
-        "BonusMedia":  "Blu-ray",
-        "BonusDesc":  "Day of Maid Live 2024",
-        "Publisher":  "Pony Canyon",
-        "ReleaseDate":  "2024-09-25T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/21%20Epic%20Narratives.png"
-    },
-    {
         "Name":  "BAND-MAID ACOUSTIC OKYUJI (2024)",
         "Work":  "BAND-MAID ACOUSTIC OKYUJI (2024)",
         "Type":  "Live Album",
@@ -880,20 +880,6 @@
         "Publisher":  "",
         "ReleaseDate":  "2024-12-25T00:00:00",
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/22%20Acoustic%202024.jpg"
-    },
-    {
-        "Name":  "SCOOOOOP (CD + Blu-ray + Poster Style Booklet)",
-        "Work":  "SCOOOOOP",
-        "Type":  "EP",
-        "TrackList":  "1：Present Perfect\r\n2：Ready to Rock　\r\n3：What is justice?　\r\n4：SUPER SUNSHINE 　\r\n5：SION\r\n6：Dilly-Dally\r\n7：Zen\r\n8：Lock and Load",
-        "URL":  "https://ampedjapan.com/products/band-maid-scooooop-limited-edition-cd-blu-ray-poster-style-booklet-special-packaging",
-        "Description":  "BAND-MAID \"SCOOOOOP\" Limited Edition (CD + Blu-ray + Poster Style Booklet) (Special Packaging)",
-        "Media":  "CD+Blu-ray",
-        "BonusMedia":  "Blu-ray",
-        "BonusDesc":  "Zen (Instrumental Video), Ready to Rock (Instrumental Video), What is justice? (Instrumental Video)",
-        "Publisher":  "Pony Canyon",
-        "ReleaseDate":  "2025-10-22T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/SCOOOOOP.png"
     },
     {
         "Name":  "SCOOOOOP (CD + DVD)",
@@ -919,6 +905,20 @@
         "Media":  "CD",
         "BonusMedia":  "",
         "BonusDesc":  null,
+        "Publisher":  "Pony Canyon",
+        "ReleaseDate":  "2025-10-22T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/SCOOOOOP.png"
+    },
+    {
+        "Name":  "SCOOOOOP (CD + Blu-ray + Poster Style Booklet)",
+        "Work":  "SCOOOOOP",
+        "Type":  "EP",
+        "TrackList":  "1：Present Perfect\r\n2：Ready to Rock　\r\n3：What is justice?　\r\n4：SUPER SUNSHINE 　\r\n5：SION\r\n6：Dilly-Dally\r\n7：Zen\r\n8：Lock and Load",
+        "URL":  "https://ampedjapan.com/products/band-maid-scooooop-limited-edition-cd-blu-ray-poster-style-booklet-special-packaging",
+        "Description":  "BAND-MAID \"SCOOOOOP\" Limited Edition (CD + Blu-ray + Poster Style Booklet) (Special Packaging)",
+        "Media":  "CD+Blu-ray",
+        "BonusMedia":  "Blu-ray",
+        "BonusDesc":  "Zen (Instrumental Video), Ready to Rock (Instrumental Video), What is justice? (Instrumental Video)",
         "Publisher":  "Pony Canyon",
         "ReleaseDate":  "2025-10-22T00:00:00",
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/SCOOOOOP.png"
@@ -980,20 +980,6 @@
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png"
     },
     {
-        "Name":  "BAND-MAID - ENERGETIC - First Press Limited Edition [CD + Blu-ray]",
-        "Work":  "ENERGETIC",
-        "Type":  "Single",
-        "TrackList":  "1. ENERGETIC\r\n2. Days\r\n3. CAGE",
-        "URL":  "https://ampedjapan.com/products/band-maid-energetic-first-press-limited-edition-cd-blu-ray",
-        "Description":  "BAND-MAID - ENERGETIC - First Press Limited Edition [CD + Blu-ray] with BAND-MAID ZEPP TOUR 2024 TOKYO ( 2024.11.26 )",
-        "Media":  "CD+Blu-ray",
-        "BonusMedia":  "DVD",
-        "BonusDesc":  "BAND-MAID ZEPP TOUR 2024 TOKYO ( 2024.11.26 )",
-        "Publisher":  "Pony Canyon",
-        "ReleaseDate":  "2026-06-24T00:00:00",
-        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/ENERGETIC.png"
-    },
-    {
         "Name":  "BAND-MAID - ENERGETIC - First Press Limited Edition [CD + DVD]",
         "Work":  "ENERGETIC",
         "Type":  "Single",
@@ -1001,6 +987,20 @@
         "URL":  "https://ampedjapan.com/products/band-maid-energetic-first-press-limited-edition-cd-dvd",
         "Description":  "BAND-MAID - ENERGETIC - First Press Limited Edition [CD + DVD] with BAND-MAID ZEPP TOUR 2024 TOKYO ( 2024.11.26 )",
         "Media":  "CD+DVD",
+        "BonusMedia":  "DVD",
+        "BonusDesc":  "BAND-MAID ZEPP TOUR 2024 TOKYO ( 2024.11.26 )",
+        "Publisher":  "Pony Canyon",
+        "ReleaseDate":  "2026-06-24T00:00:00",
+        "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/ENERGETIC.png"
+    },
+    {
+        "Name":  "BAND-MAID - ENERGETIC - First Press Limited Edition [CD + Blu-ray]",
+        "Work":  "ENERGETIC",
+        "Type":  "Single",
+        "TrackList":  "1. ENERGETIC\r\n2. Days\r\n3. CAGE",
+        "URL":  "https://ampedjapan.com/products/band-maid-energetic-first-press-limited-edition-cd-blu-ray",
+        "Description":  "BAND-MAID - ENERGETIC - First Press Limited Edition [CD + Blu-ray] with BAND-MAID ZEPP TOUR 2024 TOKYO ( 2024.11.26 )",
+        "Media":  "CD+Blu-ray",
         "BonusMedia":  "DVD",
         "BonusDesc":  "BAND-MAID ZEPP TOUR 2024 TOKYO ( 2024.11.26 )",
         "Publisher":  "Pony Canyon",
@@ -1062,5 +1062,33 @@
         "Publisher":  "Pony Canyon",
         "ReleaseDate":  "2026-10-28T00:00:00",
         "AlbumCoverURL":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/SPIN.jpg"
+    },
+    {
+        "Name":  "2025.7.12 Live at TOYOSU PIT (Blu-ray)",
+        "Work":  "2025.7.12 Live at TOYOSU PIT",
+        "Type":  "Live Video",
+        "TrackList":  "1. Zen\r\n2. Unleash!!!!!\r\n3. DOMINATION\r\n4. Protect You\r\n5. Forbidden tale\r\n6. Toi et moi\r\n7. Play\r\n8. Medley: secret My lips / Blooming / 輪廻 / H-G-K / BLACK HOLE / Warning! / Why Why Why / influencer / glory / SHOW THEM\r\n9. Brightest star\r\n10. Get to the top\r\n11. Don\u0027t you tell ME\r\n12. HATE?\r\n13. Shambles\r\n14. Choose me\r\n15. What is justice?\r\n16. Screaming\r\n17. NO GOD\r\n18. TAMAYA!\r\n19. Ready to Rock",
+        "URL":  "https://ampedjapan.com/products/band-maid-spin-first-press-limited-edition-cd-blu-rayhttps://ampedjapan.com/products/band-maid-spin-first-press-limited-edition-cd-blu-ray",
+        "Description":  "First Press Limited Edition [CD + Blu-ray]",
+        "Media":  "CD+Blu-ray",
+        "BonusMedia":  "Blu-ray",
+        "BonusDesc":  "BAND-MAID TOUR 2025 TOYOSU PIT ( 2025.7.12 )",
+        "Publisher":  "Pony Canyon",
+        "ReleaseDate":  "2026-10-28T00:00:00",
+        "AlbumCoverURL":  "https://img.youtube.com/vi/5I6VV4HYnW8/hqdefault.jpg"
+    },
+    {
+        "Name":  "2025.7.12 Live at TOYOSU PIT (DVD)",
+        "Work":  "2025.7.12 Live at TOYOSU PIT",
+        "Type":  "Live Video",
+        "TrackList":  "1. Zen\r\n2. Unleash!!!!!\r\n3. DOMINATION\r\n4. Protect You\r\n5. Forbidden tale\r\n6. Toi et moi\r\n7. Play\r\n8. Medley: secret My lips / Blooming / 輪廻 / H-G-K / BLACK HOLE / Warning! / Why Why Why / influencer / glory / SHOW THEM\r\n9. Brightest star\r\n10. Get to the top\r\n11. Don\u0027t you tell ME\r\n12. HATE?\r\n13. Shambles\r\n14. Choose me\r\n15. What is justice?\r\n16. Screaming\r\n17. NO GOD\r\n18. TAMAYA!\r\n19. Ready to Rock",
+        "URL":  "First Press Limited Edition [CD + DVD]http://First Press Limited Edition [CD + DVD]",
+        "Description":  "First Press Limited Edition [CD + DVD]",
+        "Media":  "CD+DVD",
+        "BonusMedia":  "DVD",
+        "BonusDesc":  "BAND-MAID TOUR 2025 TOYOSU PIT ( 2025.7.12 )",
+        "Publisher":  "Pony Canyon",
+        "ReleaseDate":  "2026-10-28T00:00:00",
+        "AlbumCoverURL":  "https://img.youtube.com/vi/5I6VV4HYnW8/hqdefault.jpg"
     }
 ]
