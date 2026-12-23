@@ -1,38 +1,6 @@
-﻿[
-    {
-        "Category":  "Live Debut",
-        "Item":  "① Akasimahen ",
-        "Detail":  " 👘 was first played live 7 years ago at KBS Hall, Kyoto, Japan",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Toyosu%20Pit%20colorpop.png"
-    },
-    {
-        "Category":  "Live Debut",
-        "Item":  "② Gion-Cho ",
-        "Detail":  " 👘 was first played live 7 years ago at KBS Hall, Kyoto, Japan",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Toyosu%20Pit%20colorpop.png"
-    },
-    {
-        "Category":  "Live Debut",
-        "Item":  "③ Tora and Tora ",
-        "Detail":  " 👘 was first played live 7 years ago at KBS Hall, Kyoto, Japan",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/Toyosu%20Pit%20colorpop.png"
-    },
-    {
-        "Category":  "Okyuji",
-        "Item":  "① 10 years ago 🗾",
-        "Detail":  "  🇯🇵 Club Lizard - Yokohama,JP [0 songs]",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
-    },
-    {
-        "Category":  "Okyuji",
-        "Item":  "② 8 years ago 🗾",
-        "Detail":  "  🇯🇵 Port Messe Nagoya - Nagoya,JP [7 songs]",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
-    },
-    {
-        "Category":  "Okyuji",
-        "Item":  "③ 7 years ago 🗾",
-        "Detail":  "  🇯🇵 KBS Hall - Kyoto,JP [24 songs]",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
-    }
-]
+﻿{
+    "Category":  "Okyuji",
+    "Item":  "① 11 years ago 🗾",
+    "Detail":  "  🇯🇵 ell. FITS ALL - Nagoya,JP [7 songs]",
+    "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
+}
