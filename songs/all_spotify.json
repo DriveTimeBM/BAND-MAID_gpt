@@ -1,42 +1,12 @@
 ﻿[
     {
-        "Name":  "FATE",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png",
-        "Streams":  1823816,
-        "URL":  "https://open.spotify.com/track/0j193Qp4SusgguMBmsDWLF",
-        "SpotifyRank":  38,
-        "ReleaseDate":  "2018-02-14",
-        "YTViews":  488673,
-        "YTRank":  67
-    },
-    {
-        "Name":  "Spirit!!",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png",
-        "Streams":  1307906,
-        "URL":  "https://open.spotify.com/track/6RqbFrSqnAFbnBAe6zRfuo",
-        "SpotifyRank":  55,
-        "ReleaseDate":  "2018-02-14",
-        "YTViews":  373510,
-        "YTRank":  77
-    },
-    {
-        "Name":  "Rock in me",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png",
-        "Streams":  1478316,
-        "URL":  "https://open.spotify.com/track/34rLeFEq8rPrLjRXE0vySe",
-        "SpotifyRank":  50,
-        "ReleaseDate":  "2018-02-14",
-        "YTViews":  635100,
-        "YTRank":  60
-    },
-    {
         "Name":  "start over",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/08%20start%20over.png",
         "Streams":  1394644,
         "URL":  "https://open.spotify.com/track/7CqQ1kpfX8F97qvIFndjzc",
         "SpotifyRank":  53,
         "ReleaseDate":  "2018-07-25",
-        "YTViews":  2610088,
+        "YTViews":  2610325,
         "YTRank":  40
     },
     {
@@ -46,17 +16,17 @@
         "URL":  "https://open.spotify.com/track/4SkIrSPNnHYaxJwmD3B3gz",
         "SpotifyRank":  33,
         "ReleaseDate":  "2018-07-25",
-        "YTViews":  364599,
+        "YTViews":  364899,
         "YTRank":  80
     },
     {
         "Name":  "I\u0027ll",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/20%20unleash.png",
-        "Streams":  932652,
+        "Streams":  932824,
         "URL":  "https://open.spotify.com/track/62EErWjCzzsNKiwQVJBiTW",
         "SpotifyRank":  77,
         "ReleaseDate":  "2022-09-21",
-        "YTViews":  462014,
+        "YTViews":  462279,
         "YTRank":  71
     },
     {
@@ -66,17 +36,17 @@
         "URL":  "https://open.spotify.com/track/7tH4wNb0jxpLCMxjQ4NOrX",
         "SpotifyRank":  23,
         "ReleaseDate":  "2017-07-19",
-        "YTViews":  6226373,
+        "YTViews":  6227279,
         "YTRank":  13
     },
     {
         "Name":  "Choose me",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/06%20daydreaming_choose_me.png",
-        "Streams":  16472228,
+        "Streams":  16476046,
         "URL":  "https://open.spotify.com/track/130dsYbbXp9jQnETiJ7axI",
         "SpotifyRank":  1,
         "ReleaseDate":  "2017-07-19",
-        "YTViews":  20778465,
+        "YTViews":  20783266,
         "YTRank":  2
     },
     {
@@ -86,7 +56,7 @@
         "URL":  "https://open.spotify.com/track/5NCBGyWQXC74CFHLOE8SXu",
         "SpotifyRank":  8,
         "ReleaseDate":  "2017-07-19",
-        "YTViews":  3223536,
+        "YTViews":  3224145,
         "YTRank":  35
     },
     {
@@ -96,7 +66,7 @@
         "URL":  "https://open.spotify.com/track/1oFx08aFKXWlxv0hkzb1Ok",
         "SpotifyRank":  12,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  820697,
+        "YTViews":  821053,
         "YTRank":  58
     },
     {
@@ -106,7 +76,7 @@
         "URL":  "https://open.spotify.com/track/0EzwSADbv37ola3YRRMhTc",
         "SpotifyRank":  48,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  460776,
+        "YTViews":  460919,
         "YTRank":  72
     },
     {
@@ -116,8 +86,38 @@
         "URL":  "https://open.spotify.com/track/2VxoDPnyxNF976DK9rlVU6",
         "SpotifyRank":  3,
         "ReleaseDate":  "2018-02-08",
-        "YTViews":  11446302,
+        "YTViews":  11448650,
         "YTRank":  6
+    },
+    {
+        "Name":  "FATE",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png",
+        "Streams":  1823816,
+        "URL":  "https://open.spotify.com/track/0j193Qp4SusgguMBmsDWLF",
+        "SpotifyRank":  38,
+        "ReleaseDate":  "2018-02-14",
+        "YTViews":  488842,
+        "YTRank":  67
+    },
+    {
+        "Name":  "Spirit!!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png",
+        "Streams":  1307906,
+        "URL":  "https://open.spotify.com/track/6RqbFrSqnAFbnBAe6zRfuo",
+        "SpotifyRank":  55,
+        "ReleaseDate":  "2018-02-14",
+        "YTViews":  373610,
+        "YTRank":  77
+    },
+    {
+        "Name":  "Rock in me",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png",
+        "Streams":  1478316,
+        "URL":  "https://open.spotify.com/track/34rLeFEq8rPrLjRXE0vySe",
+        "SpotifyRank":  50,
+        "ReleaseDate":  "2018-02-14",
+        "YTViews":  635346,
+        "YTRank":  60
     },
     {
         "Name":  "CLANG",
@@ -126,17 +126,17 @@
         "URL":  "https://open.spotify.com/track/5W0TmFbf99HsjItflpvu2y",
         "SpotifyRank":  59,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  489897,
+        "YTViews":  490042,
         "YTRank":  66
     },
     {
         "Name":  "Turn me on",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/07%20world_domination.png",
-        "Streams":  2037788,
+        "Streams":  2038018,
         "URL":  "https://open.spotify.com/track/0hGTThyoYWRDRFyol7DtWO",
         "SpotifyRank":  29,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  473394,
+        "YTViews":  473595,
         "YTRank":  69
     },
     {
@@ -146,7 +146,7 @@
         "URL":  "https://open.spotify.com/track/6W1ldyQrd6hQVW0DL3W1Xb",
         "SpotifyRank":  61,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  365881,
+        "YTViews":  365988,
         "YTRank":  79
     },
     {
@@ -156,7 +156,7 @@
         "URL":  "https://open.spotify.com/track/4f3EXChqyGkqWNwGEeBKIL",
         "SpotifyRank":  46,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  506399,
+        "YTViews":  506618,
         "YTRank":  65
     },
     {
@@ -166,7 +166,7 @@
         "URL":  "https://open.spotify.com/track/4vjnMw710G5ST5XtGfmoaA",
         "SpotifyRank":  73,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  471748,
+        "YTViews":  471889,
         "YTRank":  70
     },
     {
@@ -176,7 +176,7 @@
         "URL":  "https://open.spotify.com/track/26P0PvxuRYcgzxeHZ4rjD0",
         "SpotifyRank":  6,
         "ReleaseDate":  "2018-02-14",
-        "YTViews":  13621357,
+        "YTViews":  13623755,
         "YTRank":  5
     },
     {
@@ -186,7 +186,7 @@
         "URL":  "https://open.spotify.com/track/6W16DrkVuf0DDPhTqOjAf7",
         "SpotifyRank":  71,
         "ReleaseDate":  "2017-11-22",
-        "YTViews":  286403,
+        "YTViews":  286524,
         "YTRank":  87
     },
     {
@@ -196,7 +196,7 @@
         "URL":  "https://open.spotify.com/track/1bgpOs3FeHhbpFSZkApGkZ",
         "SpotifyRank":  34,
         "ReleaseDate":  "2022-09-21",
-        "YTViews":  3451561,
+        "YTViews":  3452217,
         "YTRank":  32
     },
     {
@@ -206,17 +206,17 @@
         "URL":  "https://open.spotify.com/track/1gTErh8Un4YQFfeaIS2KNi",
         "SpotifyRank":  30,
         "ReleaseDate":  "2022-09-21",
-        "YTViews":  2336652,
+        "YTViews":  2338670,
         "YTRank":  42
     },
     {
         "Name":  "secret MAIKO lips",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/11%20BAND-MAIKO.png",
-        "Streams":  2251051,
+        "Streams":  2253591,
         "URL":  "https://open.spotify.com/track/43TrzIBj0B1mq4Z6z7zxeN",
         "SpotifyRank":  26,
         "ReleaseDate":  "2018-04-01",
-        "YTViews":  5115880,
+        "YTViews":  5116575,
         "YTRank":  17
     },
     {
@@ -226,17 +226,17 @@
         "URL":  "https://open.spotify.com/track/6QeWRDA4hBnMy3zZA0mQUj",
         "SpotifyRank":  47,
         "ReleaseDate":  "2019-04-01",
-        "YTViews":  2453195,
+        "YTViews":  2453521,
         "YTRank":  41
     },
     {
         "Name":  "Tora and Tora",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/11%20BAND-MAIKO.png",
-        "Streams":  940479,
+        "Streams":  941474,
         "URL":  "https://open.spotify.com/track/45J1wiCeGG61mfxtANxOrW",
         "SpotifyRank":  75,
         "ReleaseDate":  "2019-04-01",
-        "YTViews":  127979,
+        "YTViews":  128051,
         "YTRank":  119
     },
     {
@@ -246,7 +246,7 @@
         "URL":  "https://open.spotify.com/track/5S4ggMEDhYqiYsynFZdviT",
         "SpotifyRank":  113,
         "ReleaseDate":  "2019-04-01",
-        "YTViews":  95100,
+        "YTViews":  95155,
         "YTRank":  125
     },
     {
@@ -256,7 +256,7 @@
         "URL":  "https://open.spotify.com/track/1UnkmRjUwraXtKHcXkMT8A",
         "SpotifyRank":  117,
         "ReleaseDate":  "2019-04-01",
-        "YTViews":  79192,
+        "YTViews":  79246,
         "YTRank":  127
     },
     {
@@ -266,7 +266,7 @@
         "URL":  "https://open.spotify.com/track/38BiuZplQ3RQUVBkqTTMJm",
         "SpotifyRank":  118,
         "ReleaseDate":  "2019-04-01",
-        "YTViews":  69010,
+        "YTViews":  69049,
         "YTRank":  128
     },
     {
@@ -276,7 +276,7 @@
         "URL":  "https://open.spotify.com/track/4AOUNHPHTRqViypBP3lss9",
         "SpotifyRank":  60,
         "ReleaseDate":  "2019-04-01",
-        "YTViews":  97866,
+        "YTViews":  98002,
         "YTRank":  124
     },
     {
@@ -286,7 +286,7 @@
         "URL":  "https://open.spotify.com/track/5RjEJEBvz2WmO7vmfk07aR",
         "SpotifyRank":  95,
         "ReleaseDate":  "2023-02-22",
-        "YTViews":  1273807,
+        "YTViews":  1274021,
         "YTRank":  52
     },
     {
@@ -296,7 +296,7 @@
         "URL":  "https://open.spotify.com/track/590KvwnYag62VRzmXM7dOk",
         "SpotifyRank":  22,
         "ReleaseDate":  "2023-08-04",
-        "YTViews":  4034333,
+        "YTViews":  4035727,
         "YTRank":  24
     },
     {
@@ -306,17 +306,17 @@
         "URL":  "https://open.spotify.com/track/40TLhCcFCk1rkAYm6byist",
         "SpotifyRank":  104,
         "ReleaseDate":  "2024-04-17",
-        "YTViews":  1737110,
+        "YTViews":  1737591,
         "YTRank":  47
     },
     {
         "Name":  "Show Them",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/showthem_M.jpg",
         "Streams":  3125551,
-        "URL":  "https://open.spotify.com/track/5iwUZKQYzX743WQr3MgnjG",
+        "URL":  "#https://open.spotify.com/track/1R8ySPyx70K3OsXZ37uYyn#",
         "SpotifyRank":  19,
         "ReleaseDate":  "2024-08-07",
-        "YTViews":  3970022,
+        "YTViews":  3971630,
         "YTRank":  27
     },
     {
@@ -326,8 +326,38 @@
         "URL":  "https://open.spotify.com/track/6ww9DfnKo53Bk7NuM382LY",
         "SpotifyRank":  122,
         "ReleaseDate":  "2024-07-21",
-        "YTViews":  720185,
+        "YTViews":  720525,
         "YTRank":  59
+    },
+    {
+        "Name":  "I still seek revenge.",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
+        "Streams":  915823,
+        "URL":  "https://open.spotify.com/track/7tbj3JFxYmRH0jbeJ4Zh1j",
+        "SpotifyRank":  78,
+        "ReleaseDate":  "2021-01-20",
+        "YTViews":  477906,
+        "YTRank":  68
+    },
+    {
+        "Name":  "H-G-K",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
+        "Streams":  1707824,
+        "URL":  "https://open.spotify.com/track/45N6bBZ7DdDSGBsuiEAvqD",
+        "SpotifyRank":  42,
+        "ReleaseDate":  "2021-01-20",
+        "YTViews":  520537,
+        "YTRank":  64
+    },
+    {
+        "Name":  "SAYONAKIDORI",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
+        "Streams":  1588282,
+        "URL":  "https://open.spotify.com/track/3tZRykqJTASRfa5gGf9Cpp",
+        "SpotifyRank":  49,
+        "ReleaseDate":  "2021-01-20",
+        "YTViews":  1681910,
+        "YTRank":  48
     },
     {
         "Name":  "Forbidden tale",
@@ -336,7 +366,7 @@
         "URL":  "https://open.spotify.com/track/2yRRbMy2Qw4IXrfrZ5sedm",
         "SpotifyRank":  116,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  1942272,
+        "YTViews":  1942881,
         "YTRank":  44
     },
     {
@@ -346,7 +376,7 @@
         "URL":  "https://open.spotify.com/track/5emGoWQuA8oOEbbUpZv0xX",
         "SpotifyRank":  115,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  232642,
+        "YTViews":  232841,
         "YTRank":  95
     },
     {
@@ -356,58 +386,8 @@
         "URL":  "https://open.spotify.com/track/05r6e2c6w3owvRMgQO6Z00",
         "SpotifyRank":  121,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  267288,
+        "YTViews":  267509,
         "YTRank":  89
-    },
-    {
-        "Name":  "Moratorium",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png",
-        "Streams":  1996197,
-        "URL":  "https://open.spotify.com/track/6mpI27MYRbWYFiwew7oXzR",
-        "SpotifyRank":  31,
-        "ReleaseDate":  "2017-01-11",
-        "YTViews":  309861,
-        "YTRank":  85
-    },
-    {
-        "Name":  "CROSS",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png",
-        "Streams":  2004187,
-        "URL":  "https://open.spotify.com/track/5cpnywSGzX1Puth3ppa2rN",
-        "SpotifyRank":  32,
-        "ReleaseDate":  "2017-01-11",
-        "YTViews":  1470597,
-        "YTRank":  50
-    },
-    {
-        "Name":  "OOPARTS",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png",
-        "Streams":  713473,
-        "URL":  "https://open.spotify.com/track/57KeACFXpYtyunmjhiLYD3",
-        "SpotifyRank":  103,
-        "ReleaseDate":  "2017-01-11",
-        "YTViews":  157356,
-        "YTRank":  113
-    },
-    {
-        "Name":  "HONKAI",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
-        "Streams":  893882,
-        "URL":  "https://open.spotify.com/track/4bCHpstXiD0lJQLmNmYySk",
-        "SpotifyRank":  81,
-        "ReleaseDate":  "2021-01-20",
-        "YTViews":  536099,
-        "YTRank":  63
-    },
-    {
-        "Name":  "BLACK HOLE",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
-        "Streams":  1217735,
-        "URL":  "https://open.spotify.com/track/6jLSMISjhuNnDIkDAjWlq5",
-        "SpotifyRank":  63,
-        "ReleaseDate":  "2021-01-20",
-        "YTViews":  579758,
-        "YTRank":  61
     },
     {
         "Name":  "Be OK",
@@ -462,7 +442,7 @@
     {
         "Name":  "Big Dad",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/01%20maid_in_japan.png",
-        "Streams":  750257,
+        "Streams":  750641,
         "URL":  "https://open.spotify.com/track/1bdUoOSL60s5mUxoOz5Pk4",
         "SpotifyRank":  96,
         "ReleaseDate":  "2014-01-08",
@@ -502,11 +482,11 @@
     {
         "Name":  "Thrill",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/02%20new_beginning.png",
-        "Streams":  7779834,
+        "Streams":  7782107,
         "URL":  "https://open.spotify.com/track/1yDsdnMkRLLV8RNpiPwlkU",
         "SpotifyRank":  4,
         "ReleaseDate":  "2014-08-13",
-        "YTViews":  26750542,
+        "YTViews":  26755507,
         "YTRank":  1
     },
     {
@@ -526,7 +506,7 @@
         "URL":  "https://open.spotify.com/track/2NVYDGSFmnvJwKzX2qNtTM",
         "SpotifyRank":  110,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  170925,
+        "YTViews":  171022,
         "YTRank":  110
     },
     {
@@ -536,7 +516,7 @@
         "URL":  "https://open.spotify.com/track/3vzKGHG8L0avvtkUzFSp6w",
         "SpotifyRank":  65,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  1233431,
+        "YTViews":  1233702,
         "YTRank":  53
     },
     {
@@ -546,7 +526,7 @@
         "URL":  "https://open.spotify.com/track/1CPLXhE8X7t9Oqijmnrcu9",
         "SpotifyRank":  91,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  289645,
+        "YTViews":  289914,
         "YTRank":  86
     },
     {
@@ -556,7 +536,7 @@
         "URL":  "https://open.spotify.com/track/33QkSbkPe0DZ5PEewNYWEv",
         "SpotifyRank":  44,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  333981,
+        "YTViews":  334218,
         "YTRank":  84
     },
     {
@@ -566,17 +546,17 @@
         "URL":  "https://open.spotify.com/track/0S6wuDXHdmsKetgEXEMgUh",
         "SpotifyRank":  17,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  19343093,
+        "YTViews":  19344638,
         "YTRank":  3
     },
     {
         "Name":  "Price of Pride",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/02%20new_beginning.png",
-        "Streams":  717331,
+        "Streams":  717876,
         "URL":  "https://open.spotify.com/track/7f7EEV9szlk0uogNNEcWSJ",
         "SpotifyRank":  101,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  178981,
+        "YTViews":  179083,
         "YTRank":  107
     },
     {
@@ -586,7 +566,7 @@
         "URL":  "https://open.spotify.com/track/763NEBHq57Ta06tdTovFIh",
         "SpotifyRank":  72,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  167900,
+        "YTViews":  168018,
         "YTRank":  111
     },
     {
@@ -596,7 +576,7 @@
         "URL":  "https://open.spotify.com/track/5dGUxBhCkDVi02iiMtt9J4",
         "SpotifyRank":  106,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  201457,
+        "YTViews":  201594,
         "YTRank":  104
     },
     {
@@ -606,7 +586,7 @@
         "URL":  "https://open.spotify.com/track/6Sj1Wr4W2YEotcTYVx4ma7",
         "SpotifyRank":  69,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  128240,
+        "YTViews":  128331,
         "YTRank":  118
     },
     {
@@ -616,7 +596,7 @@
         "URL":  "https://open.spotify.com/track/13R2yrlxdRvsbtDrlHv3ZO",
         "SpotifyRank":  36,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  5782848,
+        "YTViews":  5783287,
         "YTRank":  16
     },
     {
@@ -626,7 +606,7 @@
         "URL":  "https://open.spotify.com/track/4UlybsnjfVNPtn6rdliNUB",
         "SpotifyRank":  93,
         "ReleaseDate":  "2015-11-18",
-        "YTViews":  367283,
+        "YTViews":  367444,
         "YTRank":  78
     },
     {
@@ -636,7 +616,7 @@
         "URL":  "https://open.spotify.com/track/2Ch7F5qC1NS5gNLEmPiRao",
         "SpotifyRank":  25,
         "ReleaseDate":  "2016-04-07",
-        "YTViews":  8463973,
+        "YTViews":  8465118,
         "YTRank":  8
     },
     {
@@ -646,7 +626,7 @@
         "URL":  "https://open.spotify.com/track/0lbFU91svPj6O7NKKqQj6d",
         "SpotifyRank":  107,
         "ReleaseDate":  "2016-05-18",
-        "YTViews":  112903,
+        "YTViews":  112955,
         "YTRank":  122
     },
     {
@@ -656,7 +636,7 @@
         "URL":  "https://open.spotify.com/track/5RHgxz1fYZDD2POMxBZmh3",
         "SpotifyRank":  84,
         "ReleaseDate":  "2016-05-18",
-        "YTViews":  156103,
+        "YTViews":  156188,
         "YTRank":  114
     },
     {
@@ -666,7 +646,7 @@
         "URL":  "https://open.spotify.com/track/4AUzKVmET6xYBmxcmov4Zu",
         "SpotifyRank":  16,
         "ReleaseDate":  "2019-01-16",
-        "YTViews":  3555761,
+        "YTViews":  3556129,
         "YTRank":  31
     },
     {
@@ -676,7 +656,7 @@
         "URL":  "https://open.spotify.com/track/6T453iUKBiSkLFaNr1zQvQ",
         "SpotifyRank":  67,
         "ReleaseDate":  "2019-01-16",
-        "YTViews":  212113,
+        "YTViews":  212311,
         "YTRank":  101
     },
     {
@@ -686,7 +666,7 @@
         "URL":  "https://open.spotify.com/track/6I4pECm2Pks71VFFZBf1tm",
         "SpotifyRank":  10,
         "ReleaseDate":  "2018-11-02",
-        "YTViews":  4943913,
+        "YTViews":  4944865,
         "YTRank":  18
     },
     {
@@ -696,7 +676,7 @@
         "URL":  "https://open.spotify.com/track/6Dy3E31O7zPYGR16v0ujVq",
         "SpotifyRank":  66,
         "ReleaseDate":  "2019-01-16",
-        "YTViews":  139905,
+        "YTViews":  140064,
         "YTRank":  117
     },
     {
@@ -706,7 +686,7 @@
         "URL":  "https://open.spotify.com/track/6M6P8P8vcjPLiCpGnQRLwt",
         "SpotifyRank":  70,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  214153,
+        "YTViews":  214253,
         "YTRank":  100
     },
     {
@@ -716,7 +696,7 @@
         "URL":  "https://open.spotify.com/track/01RUYS50ZQzgFyOpxxBWSZ",
         "SpotifyRank":  57,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  251515,
+        "YTViews":  251682,
         "YTRank":  91
     },
     {
@@ -726,7 +706,7 @@
         "URL":  "https://open.spotify.com/track/65brJ9y3iba4UzKvdUtFjY",
         "SpotifyRank":  40,
         "ReleaseDate":  "2019-08-07",
-        "YTViews":  3300317,
+        "YTViews":  3301304,
         "YTRank":  33
     },
     {
@@ -736,37 +716,37 @@
         "URL":  "https://open.spotify.com/track/1EHjwJ9CXrCfsudSnuJxvF",
         "SpotifyRank":  99,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  230132,
+        "YTViews":  230266,
         "YTRank":  96
     },
     {
         "Name":  "Dilemma",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/12%20CONQUEROR.png",
-        "Streams":  780281,
+        "Streams":  781094,
         "URL":  "https://open.spotify.com/track/0UkGRZQqZrOIevvdslZJ1p",
         "SpotifyRank":  94,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  261540,
+        "YTViews":  261731,
         "YTRank":  90
     },
     {
         "Name":  "The one",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/21%20Epic%20Narratives.png",
-        "Streams":  369714,
+        "Streams":  370000,
         "URL":  "https://open.spotify.com/track/0VLPrI6v6fIxcuxdAl20c1",
         "SpotifyRank":  120,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  279358,
+        "YTViews":  279565,
         "YTRank":  88
     },
     {
         "Name":  "Go easy",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/21%20Epic%20Narratives.png",
-        "Streams":  226600,
+        "Streams":  226934,
         "URL":  "https://open.spotify.com/track/4k1NrrlfgL2kCYqCgsG8tw",
         "SpotifyRank":  126,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  218511,
+        "YTViews":  218661,
         "YTRank":  99
     },
     {
@@ -776,7 +756,7 @@
         "URL":  "https://open.spotify.com/track/2jlIA1LAmh3RS1W106mmTU",
         "SpotifyRank":  123,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  1107144,
+        "YTViews":  1107576,
         "YTRank":  54
     },
     {
@@ -786,7 +766,7 @@
         "URL":  "https://open.spotify.com/track/6dQVwIAhfHm0X0Btl9W4VR",
         "SpotifyRank":  125,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  250602,
+        "YTViews":  250763,
         "YTRank":  93
     },
     {
@@ -796,7 +776,7 @@
         "URL":  "https://open.spotify.com/track/08NrK7NxAWsSZ6lhHqwQC5",
         "SpotifyRank":  130,
         "ReleaseDate":  "2024-09-25",
-        "YTViews":  154840,
+        "YTViews":  154920,
         "YTRank":  115
     },
     {
@@ -806,7 +786,7 @@
         "URL":  "https://open.spotify.com/track/5DjQYA6RdIxQ3bEIckwfx9",
         "SpotifyRank":  54,
         "ReleaseDate":  "2024-07-05",
-        "YTViews":  2758649,
+        "YTViews":  2759552,
         "YTRank":  39
     },
     {
@@ -816,7 +796,7 @@
         "URL":  "https://open.spotify.com/track/060MftY3uM3R3r1miNh9ys",
         "SpotifyRank":  28,
         "ReleaseDate":  "2025-01-13",
-        "YTViews":  4465304,
+        "YTViews":  4467401,
         "YTRank":  21
     },
     {
@@ -826,7 +806,7 @@
         "URL":  "https://open.spotify.com/track/12DUb8A8xBvjLhuvT3pBvn",
         "SpotifyRank":  114,
         "ReleaseDate":  "2016-05-18",
-        "YTViews":  94722,
+        "YTViews":  94787,
         "YTRank":  126
     },
     {
@@ -836,17 +816,17 @@
         "URL":  "https://open.spotify.com/track/75xmWwWHmRhlT4nTxMosoT",
         "SpotifyRank":  112,
         "ReleaseDate":  "2016-05-18",
-        "YTViews":  127161,
+        "YTViews":  127240,
         "YTRank":  120
     },
     {
         "Name":  "FREEDOM",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/03%20brand_new_maid.png",
-        "Streams":  1864761,
+        "Streams":  1867053,
         "URL":  "https://open.spotify.com/track/6njKavlKlkntFIvHC1oz63",
         "SpotifyRank":  37,
         "ReleaseDate":  "2016-05-18",
-        "YTViews":  4635021,
+        "YTViews":  4636408,
         "YTRank":  19
     },
     {
@@ -856,7 +836,7 @@
         "URL":  "https://open.spotify.com/track/2JWONpgq6EQHDc2rWxECyo",
         "SpotifyRank":  68,
         "ReleaseDate":  "2016-05-18",
-        "YTViews":  3735291,
+        "YTViews":  3735664,
         "YTRank":  30
     },
     {
@@ -866,7 +846,7 @@
         "URL":  "https://open.spotify.com/track/75ZDZsEIfJa8iS67V6Q8yc",
         "SpotifyRank":  24,
         "ReleaseDate":  "2016-02-14",
-        "YTViews":  8614292,
+        "YTViews":  8615517,
         "YTRank":  7
     },
     {
@@ -876,7 +856,7 @@
         "URL":  "https://open.spotify.com/track/7yb0f788JRrvzEcmq5O0Cu",
         "SpotifyRank":  21,
         "ReleaseDate":  "2016-11-16",
-        "YTViews":  6595829,
+        "YTViews":  6596675,
         "YTRank":  12
     },
     {
@@ -886,7 +866,7 @@
         "URL":  "https://open.spotify.com/track/1KaVwmwG7RbWjrtwu1gltm",
         "SpotifyRank":  111,
         "ReleaseDate":  "2016-11-16",
-        "YTViews":  120926,
+        "YTViews":  121071,
         "YTRank":  121
     },
     {
@@ -896,7 +876,7 @@
         "URL":  "https://open.spotify.com/track/7KVzM8gaCK8Y3NHK8KMVNB",
         "SpotifyRank":  109,
         "ReleaseDate":  "2016-11-16",
-        "YTViews":  148334,
+        "YTViews":  148456,
         "YTRank":  116
     },
     {
@@ -912,11 +892,11 @@
     {
         "Name":  "Don\u0027t you tell ME",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png",
-        "Streams":  4068021,
+        "Streams":  4073948,
         "URL":  "https://open.spotify.com/track/7pnJ7ud4Ggd4zWxLaqJ2R3",
         "SpotifyRank":  9,
         "ReleaseDate":  "2017-01-10",
-        "YTViews":  7500388,
+        "YTViews":  7501795,
         "YTRank":  10
     },
     {
@@ -926,7 +906,7 @@
         "URL":  "https://open.spotify.com/track/4AeLObGpkdKSsEiX4Jjs2T",
         "SpotifyRank":  85,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  1014405,
+        "YTViews":  1014547,
         "YTRank":  56
     },
     {
@@ -936,7 +916,7 @@
         "URL":  "https://open.spotify.com/track/5PT1nttOtZDZ2uSfV1IpNJ",
         "SpotifyRank":  108,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  202622,
+        "YTViews":  202753,
         "YTRank":  103
     },
     {
@@ -946,7 +926,7 @@
         "URL":  "https://open.spotify.com/track/6VKBqQovvgnWBBF0EjreDl",
         "SpotifyRank":  90,
         "ReleaseDate":  "2019-12-11",
-        "YTViews":  1047369,
+        "YTViews":  1047715,
         "YTRank":  55
     },
     {
@@ -956,17 +936,17 @@
         "URL":  "https://open.spotify.com/track/2sI0Geda1N0cAjKnbzujHs",
         "SpotifyRank":  7,
         "ReleaseDate":  "2019-12-09",
-        "YTViews":  4629674,
+        "YTViews":  4630793,
         "YTRank":  20
     },
     {
         "Name":  "Rinne",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/12%20CONQUEROR.png",
-        "Streams":  2655859,
+        "Streams":  2659165,
         "URL":  "https://open.spotify.com/track/0GW3AhsfYnpHw2QO9B8m4r",
         "SpotifyRank":  20,
         "ReleaseDate":  "2019-11-05",
-        "YTViews":  2769567,
+        "YTViews":  2770090,
         "YTRank":  38
     },
     {
@@ -976,7 +956,7 @@
         "URL":  "https://open.spotify.com/track/23taGXZI9sFYIxdBrqeVaz",
         "SpotifyRank":  5,
         "ReleaseDate":  "2020-12-02",
-        "YTViews":  5821654,
+        "YTViews":  5822911,
         "YTRank":  15
     },
     {
@@ -986,7 +966,7 @@
         "URL":  "https://open.spotify.com/track/7yKit73HABg7GsiRVxKJ9t",
         "SpotifyRank":  76,
         "ReleaseDate":  "2020-12-02",
-        "YTViews":  99764,
+        "YTViews":  99844,
         "YTRank":  123
     },
     {
@@ -996,7 +976,7 @@
         "URL":  "https://open.spotify.com/track/5U1S4syKs86N7ot1nL1OuM",
         "SpotifyRank":  13,
         "ReleaseDate":  "2021-01-20",
-        "YTViews":  4376531,
+        "YTViews":  4377220,
         "YTRank":  22
     },
     {
@@ -1006,7 +986,7 @@
         "URL":  "https://open.spotify.com/track/69JuxDasPqta67uINvwnku",
         "SpotifyRank":  27,
         "ReleaseDate":  "2021-01-20",
-        "YTViews":  2283670,
+        "YTViews":  2284290,
         "YTRank":  43
     },
     {
@@ -1016,8 +996,38 @@
         "URL":  "https://open.spotify.com/track/1vbI2aDtejlrUJOVXGmM98",
         "SpotifyRank":  18,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  1937025,
+        "YTViews":  1937851,
         "YTRank":  45
+    },
+    {
+        "Name":  "Moratorium",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png",
+        "Streams":  1996197,
+        "URL":  "https://open.spotify.com/track/6mpI27MYRbWYFiwew7oXzR",
+        "SpotifyRank":  31,
+        "ReleaseDate":  "2017-01-11",
+        "YTViews":  310022,
+        "YTRank":  85
+    },
+    {
+        "Name":  "CROSS",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png",
+        "Streams":  2006172,
+        "URL":  "https://open.spotify.com/track/5cpnywSGzX1Puth3ppa2rN",
+        "SpotifyRank":  32,
+        "ReleaseDate":  "2017-01-11",
+        "YTViews":  1471115,
+        "YTRank":  50
+    },
+    {
+        "Name":  "OOPARTS",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/05%20just_bring_lt.png",
+        "Streams":  713473,
+        "URL":  "https://open.spotify.com/track/57KeACFXpYtyunmjhiLYD3",
+        "SpotifyRank":  103,
+        "ReleaseDate":  "2017-01-11",
+        "YTViews":  157473,
+        "YTRank":  113
     },
     {
         "Name":  "Take me higher!!",
@@ -1026,7 +1036,7 @@
         "URL":  "https://open.spotify.com/track/6BQMvthFi4kmiTUkYDcPQH",
         "SpotifyRank":  64,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  244075,
+        "YTViews":  244239,
         "YTRank":  94
     },
     {
@@ -1036,7 +1046,7 @@
         "URL":  "https://open.spotify.com/track/5XUnkYa4Fxor040HlXZsMm",
         "SpotifyRank":  102,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  209674,
+        "YTViews":  209803,
         "YTRank":  102
     },
     {
@@ -1046,7 +1056,7 @@
         "URL":  "https://open.spotify.com/track/00SUwMx3FN98r5goKOrcF9",
         "SpotifyRank":  97,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  178977,
+        "YTViews":  179060,
         "YTRank":  108
     },
     {
@@ -1056,7 +1066,7 @@
         "URL":  "https://open.spotify.com/track/3mNkWdHJK1pi1SIi8k8lQc",
         "SpotifyRank":  74,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  379541,
+        "YTViews":  379833,
         "YTRank":  76
     },
     {
@@ -1066,7 +1076,7 @@
         "URL":  "https://open.spotify.com/track/6nJYYZu1qIwmmdtNxb5J0S",
         "SpotifyRank":  86,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  219211,
+        "YTViews":  219367,
         "YTRank":  97
     },
     {
@@ -1076,7 +1086,7 @@
         "URL":  "https://open.spotify.com/track/0bpK8ljibcnkAeSZtjqzZu",
         "SpotifyRank":  98,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  219049,
+        "YTViews":  219146,
         "YTRank":  98
     },
     {
@@ -1086,17 +1096,17 @@
         "URL":  "https://open.spotify.com/track/2zGdfGj2Xr7OMXk696JZeV",
         "SpotifyRank":  35,
         "ReleaseDate":  "2017-01-11",
-        "YTViews":  4026790,
+        "YTViews":  4027371,
         "YTRank":  25
     },
     {
         "Name":  "After Life",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
-        "Streams":  3310046,
+        "Streams":  3312582,
         "URL":  "https://open.spotify.com/track/1aFJJrP1R0xIoypSRaA8dQ",
         "SpotifyRank":  14,
         "ReleaseDate":  "2020-12-14",
-        "YTViews":  4012625,
+        "YTViews":  4013294,
         "YTRank":  26
     },
     {
@@ -1106,38 +1116,8 @@
         "URL":  "https://open.spotify.com/track/5Pkm3bquCF1uRFSXXlyLde",
         "SpotifyRank":  39,
         "ReleaseDate":  "2021-01-12",
-        "YTViews":  3866290,
+        "YTViews":  3866883,
         "YTRank":  29
-    },
-    {
-        "Name":  "I still seek revenge.",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
-        "Streams":  915823,
-        "URL":  "https://open.spotify.com/track/7tbj3JFxYmRH0jbeJ4Zh1j",
-        "SpotifyRank":  78,
-        "ReleaseDate":  "2021-01-20",
-        "YTViews":  477727,
-        "YTRank":  68
-    },
-    {
-        "Name":  "H-G-K",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
-        "Streams":  1707824,
-        "URL":  "https://open.spotify.com/track/45N6bBZ7DdDSGBsuiEAvqD",
-        "SpotifyRank":  42,
-        "ReleaseDate":  "2021-01-20",
-        "YTViews":  520332,
-        "YTRank":  64
-    },
-    {
-        "Name":  "SAYONAKIDORI",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
-        "Streams":  1588282,
-        "URL":  "https://open.spotify.com/track/3tZRykqJTASRfa5gGf9Cpp",
-        "SpotifyRank":  49,
-        "ReleaseDate":  "2021-01-20",
-        "YTViews":  1681272,
-        "YTRank":  48
     },
     {
         "Name":  "Why Why Why",
@@ -1146,17 +1126,17 @@
         "URL":  "https://open.spotify.com/track/0ejxc9awogjeOcW7diw64R",
         "SpotifyRank":  88,
         "ReleaseDate":  "2021-01-20",
-        "YTViews":  359051,
+        "YTViews":  359142,
         "YTRank":  81
     },
     {
         "Name":  "CHEMICAL REACTION",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
-        "Streams":  899640,
+        "Streams":  900356,
         "URL":  "https://open.spotify.com/track/2AYtj47TZQ2L8qQyL8CimG",
         "SpotifyRank":  79,
         "ReleaseDate":  "2021-01-20",
-        "YTViews":  334515,
+        "YTViews":  334629,
         "YTRank":  83
     },
     {
@@ -1166,17 +1146,37 @@
         "URL":  "https://open.spotify.com/track/1SSLJQS5lS61mZ2Y6T6mqL",
         "SpotifyRank":  89,
         "ReleaseDate":  "2021-01-20",
-        "YTViews":  399102,
+        "YTViews":  399226,
         "YTRank":  75
+    },
+    {
+        "Name":  "HONKAI",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
+        "Streams":  893882,
+        "URL":  "https://open.spotify.com/track/4bCHpstXiD0lJQLmNmYySk",
+        "SpotifyRank":  81,
+        "ReleaseDate":  "2021-01-20",
+        "YTViews":  536299,
+        "YTRank":  63
+    },
+    {
+        "Name":  "BLACK HOLE",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/15%20unseen_world.png",
+        "Streams":  1217735,
+        "URL":  "https://open.spotify.com/track/6jLSMISjhuNnDIkDAjWlq5",
+        "SpotifyRank":  63,
+        "ReleaseDate":  "2021-01-20",
+        "YTViews":  579978,
+        "YTRank":  61
     },
     {
         "Name":  "Sense",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/18%20sense.png",
-        "Streams":  11223122,
+        "Streams":  11235863,
         "URL":  "https://open.spotify.com/track/2jnCDRKe4IfoIN2teGn308",
         "SpotifyRank":  2,
         "ReleaseDate":  "2021-10-27",
-        "YTViews":  8119308,
+        "YTViews":  8121357,
         "YTRank":  9
     },
     {
@@ -1186,7 +1186,7 @@
         "URL":  "https://open.spotify.com/track/31W28cJlXSVXpdiAnSQ0gS",
         "SpotifyRank":  62,
         "ReleaseDate":  "2021-10-27",
-        "YTViews":  556907,
+        "YTViews":  557105,
         "YTRank":  62
     },
     {
@@ -1196,7 +1196,7 @@
         "URL":  "https://open.spotify.com/track/0Gc8ndMsx7uWAN8Rgkf8HF",
         "SpotifyRank":  43,
         "ReleaseDate":  "2021-10-27",
-        "YTViews":  950830,
+        "YTViews":  951180,
         "YTRank":  57
     },
     {
@@ -1206,7 +1206,7 @@
         "URL":  "https://open.spotify.com/track/7JKs9cSTofhiZp693gzUlV",
         "SpotifyRank":  41,
         "ReleaseDate":  "2021-02-03",
-        "YTViews":  1582167,
+        "YTViews":  1582503,
         "YTRank":  49
     },
     {
@@ -1216,7 +1216,7 @@
         "URL":  "https://open.spotify.com/track/5mwQQNsrZI0wstcZfFaNOW",
         "SpotifyRank":  51,
         "ReleaseDate":  "2022-09-21",
-        "YTViews":  3015440,
+        "YTViews":  3016461,
         "YTRank":  36
     },
     {
@@ -1226,7 +1226,7 @@
         "URL":  "https://open.spotify.com/track/1oUAdxeXzLjXuBqm8GBq0K",
         "SpotifyRank":  92,
         "ReleaseDate":  "2022-09-21",
-        "YTViews":  405086,
+        "YTViews":  405302,
         "YTRank":  74
     },
     {
@@ -1236,7 +1236,7 @@
         "URL":  "https://open.spotify.com/track/5Ti8I2TZIE0CM625nT9e0H",
         "SpotifyRank":  11,
         "ReleaseDate":  "2022-08-09",
-        "YTViews":  5949699,
+        "YTViews":  5951367,
         "YTRank":  14
     },
     {
@@ -1246,7 +1246,7 @@
         "URL":  "https://open.spotify.com/track/6RmznWIj65w4YPTcfVfmpt",
         "SpotifyRank":  15,
         "ReleaseDate":  "2025-04-04",
-        "YTViews":  15931442,
+        "YTViews":  15938427,
         "YTRank":  4
     },
     {
@@ -1256,7 +1256,7 @@
         "URL":  "#https://open.spotify.com/track/21pcwg3zl1i2Gc7k1VhoH9#",
         "SpotifyRank":  45,
         "ReleaseDate":  "2025-07-18",
-        "YTViews":  6865433,
+        "YTViews":  6870623,
         "YTRank":  11
     },
     {
@@ -1266,7 +1266,7 @@
         "URL":  "#https://open.spotify.com/track/6O1zyBjfMe4PU7ie48rgqX#",
         "SpotifyRank":  119,
         "ReleaseDate":  "2025-10-22",
-        "YTViews":  3934055,
+        "YTViews":  3935199,
         "YTRank":  28
     },
     {
@@ -1276,7 +1276,7 @@
         "URL":  "#https://open.spotify.com/track/22qfV45rsOv99E9K571Y6V#",
         "SpotifyRank":  124,
         "ReleaseDate":  "2025-10-22",
-        "YTViews":  1398474,
+        "YTViews":  1399772,
         "YTRank":  51
     },
     {
@@ -1286,17 +1286,17 @@
         "URL":  "#https://open.spotify.com/track/0G88m1BynTSHMFtLkTVxgm#",
         "SpotifyRank":  129,
         "ReleaseDate":  "2025-10-22",
-        "YTViews":  358889,
+        "YTViews":  359106,
         "YTRank":  82
     },
     {
         "Name":  "Dilly-Dally",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/SCOOOOOP.png",
-        "Streams":  356186,
+        "Streams":  356659,
         "URL":  "#https://open.spotify.com/track/2pmoVnJStZcRP1Krc2jyIY#",
         "SpotifyRank":  128,
         "ReleaseDate":  "2025-10-22",
-        "YTViews":  1879962,
+        "YTViews":  1880922,
         "YTRank":  46
     },
     {
@@ -1306,7 +1306,7 @@
         "URL":  "#https://open.spotify.com/track/5L3gFBompVf9XgctOOGdnY#",
         "SpotifyRank":  131,
         "ReleaseDate":  "2025-10-22",
-        "YTViews":  201118,
+        "YTViews":  201270,
         "YTRank":  105
     },
     {
@@ -1316,7 +1316,7 @@
         "URL":  "#https://open.spotify.com/track/4bT2SJZpWtvzaXRR4edHN1#",
         "SpotifyRank":  0,
         "ReleaseDate":  "2026-06-24",
-        "YTViews":  250999,
+        "YTViews":  251335,
         "YTRank":  92
     },
     {
@@ -1326,7 +1326,7 @@
         "URL":  "#https://open.spotify.com/track/4tNgjhG1aNUXFC144kTAyH#",
         "SpotifyRank":  0,
         "ReleaseDate":  "2026-06-24",
-        "YTViews":  2938704,
+        "YTViews":  2940792,
         "YTRank":  37
     },
     {
@@ -1336,7 +1336,7 @@
         "URL":  "#https://open.spotify.com/track/1GxXpBehsAn42HrJLp59Df#",
         "SpotifyRank":  0,
         "ReleaseDate":  "2026-06-24",
-        "YTViews":  200103,
+        "YTViews":  200400,
         "YTRank":  106
     },
     {
@@ -1346,17 +1346,17 @@
         "URL":  "#https://open.spotify.com/track/4VjifkYlIftEs7dQ4V5b9I#",
         "SpotifyRank":  0,
         "ReleaseDate":  "2026-10-28",
-        "YTViews":  3266886,
+        "YTViews":  3272663,
         "YTRank":  34
     },
     {
         "Name":  "ENTROPY",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/SPIN.jpg",
-        "Streams":  63620,
+        "Streams":  68580,
         "URL":  "#https://open.spotify.com/track/4BRnKDnixzCWUdWjzlLTzy#",
         "SpotifyRank":  0,
         "ReleaseDate":  "2026-10-28",
-        "YTViews":  161325,
+        "YTViews":  161865,
         "YTRank":  112
     },
     {
@@ -1366,7 +1366,7 @@
         "URL":  "#https://open.spotify.com/track/5g0OUHVqVPaaJwrcbNRHGB#",
         "SpotifyRank":  0,
         "ReleaseDate":  "2026-10-28",
-        "YTViews":  172316,
+        "YTViews":  172809,
         "YTRank":  109
     }
 ]
