@@ -1,14 +1,26 @@
 ﻿[
     {
-        "Category":  "YouTube AGGREGATE AUDIO stream Milestones",
-        "Item":  "① Ready to Rock ",
-        "Milestone":  "🪨  aggregate AUDIO streams surpassed **3,300,000**!",
+        "Category":  "YouTube",
+        "Item":  "① BAND-MAID / HATE? (Official Live Video) https://youtu.be/yfORoQIqB3E",
+        "Milestone":  "  👀 Surpassed **1,800,000** views!",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
     },
     {
-        "Category":  "Spotify",
-        "Item":  "① Different ",
-        "Milestone":  "≠ Surpassed **7,600,000** streams!",
+        "Category":  "YouTube",
+        "Item":  "② BAND-MAID / Sense (Official Music Video) https://youtu.be/BWN6iOFjm9U",
+        "Milestone":  "  👀 Surpassed **5,300,000** views!",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+    },
+    {
+        "Category":  "Total Streams",
+        "Item":  "Spotify Total Streams",
+        "Milestone":  "  🎧 Surpassed **230** MILLION streams!",
         "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/spotify.svg"
+    },
+    {
+        "Category":  "Total Streams",
+        "Item":  "Combined Total Streams [YT+Spotify+Billi]",
+        "Milestone":  "  📺 Surpassed **540** MILLION streams!",
+        "Image":  ""
     }
 ]
