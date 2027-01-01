@@ -1,8 +1,18 @@
-{
-    "Summary":  "Release of BONDS",
-    "Location":  "",
-    "URL":  "https://bandmaid.tokyo/contents/1124542",
-    "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/BONDS.jpg",
-    "Start_Local":  "2027-01-26 10:00:00",
-    "Start_Japan":  "2027-01-27 00:00:00"
-}
+[
+    {
+        "Summary":  "Release of BONDS",
+        "Location":  "",
+        "URL":  "https://bandmaid.tokyo/contents/1124542",
+        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/album_covers/BONDS.jpg",
+        "Start_Local":  "2027-01-26 10:00:00",
+        "Start_Japan":  "2027-01-27 00:00:00"
+    },
+    {
+        "Summary":  "Saiki Birthday",
+        "Location":  "",
+        "URL":  null,
+        "Image":  "https://bandmaid.tokyo/s3/skiyaki/uploads/ckeditor/pictures/849360/content_saiki.jpg.jpg",
+        "Start_Local":  "2027-02-07 10:00:00",
+        "Start_Japan":  "2027-02-08 00:00:00"
+    }
+]

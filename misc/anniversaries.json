@@ -1,14 +1,6 @@
-﻿[
-    {
-        "Category":  "YouTube Release",
-        "Item":  "① BAND-MAID / without holding back (Official Live Video)",
-        "Detail":  "  ▶️ was released 1 year ago. https://youtu.be/oWQpbAmfZLE",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
-    },
-    {
-        "Category":  "Okyuji",
-        "Item":  "① 13 years ago 🗾",
-        "Detail":  "  🇯🇵 Only You - Tokyo,JP [0 songs]",
-        "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/photos/BM_osaka.png"
-    }
-]
+﻿{
+    "Category":  "YouTube Release",
+    "Item":  "① BAND-MAID / without holding back (Official Live Teaser 1)",
+    "Detail":  "  ▶️ was released 1 year ago. https://youtu.be/sAt4wANOaqA",
+    "Image":  "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+}
